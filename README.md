@@ -1,10 +1,14 @@
 <div align="center">
 
+<br>
+
 <img src="screenshots/sicip_banner.png" alt="Government of Bangladesh, ADB, BRAC University and SICIP logos" width="85%">
 
 <br>
 
 <h1 align="center">🐟 FishLens: Deep Learning Based Freshwater Fish Species Identification System</h1>
+
+<h1 <p><b>Name: Tarek Alam Bhuiyan</b><br>Trainee ID: 1000129291</p> </h1>
 
 <p>Final Capstone Project · Advanced Training on Semiconductor and ICT Technology, BRAC University · SICIP Batch 2</p>
 
