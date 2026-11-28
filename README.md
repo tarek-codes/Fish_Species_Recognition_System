@@ -1,6 +1,4 @@
-# 🐟 FishLens
-
-**Deep Learning Based Freshwater Fish Species Identification System**
+# 🐟 FishLens - **Deep Learning Based Freshwater Fish Species Identification System**
 
 ![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-timm-EE4C2C?logo=pytorch&logoColor=white)
