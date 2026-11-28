@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="screenshots/program_logos.png" alt="Government of Bangladesh, ADB, BRAC University and SICIP logos" width="85%">
+<img src="screenshots/sicip_banner.png" alt="Government of Bangladesh, ADB, BRAC University and SICIP logos" width="85%">
 
 <br>
 
