@@ -1,184 +1,351 @@
-# FishLens: Bangladeshi Freshwater Fish Species Identification
+# 🐟 FishLens
 
-Deep learning system to identify **28 Bangladeshi freshwater fish species** from photos, built for the SICIP Final Project (Machine Learning & Deep Learning Certification, BRAC University).
+**Deep Learning Based Freshwater Fish Species Identification System**
 
-## 1. Project Overview
-- **Goal:** Study ImageNet-pretrained CNN and Vision Transformer feature representations on freshwater fish photos, design a custom classification architecture (`FishLensHead` / `FishLensFusion`), track all experiments in MLflow, evaluate once on a strictly held-out test set, and serve the exported ONNX model in a Dockerized Streamlit app.
-- **Input:** RGB fish photo (`.jpg` / `.png`).
-- **Output:** Top-3 predicted species (English, Bangla, and scientific names) with confidence bars and a validation-calibrated `"Not sure"` uncertainty warning.
+![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-timm-EE4C2C?logo=pytorch&logoColor=white)
+![ONNX](https://img.shields.io/badge/ONNX-INT8-005CED?logo=onnx&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-30%20runs-0194E2?logo=mlflow&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-app-FF4B4B?logo=streamlit&logoColor=white)
 
-## 2. Dataset
-- **Source:** [FreshWaterFishBD-28: A Dataset of 28 Freshwater Fish Species in Bangladesh](https://data.mendeley.com/datasets/97vrvc5bf2/1) (Mendeley Data, DOI: `10.17632/97vrvc5bf2.1`, CC BY 4.0, Sajib Bormon & MD Hasan Ahmad, Jan 2026).
-- **Size:** 31,606 images across 28 species collected from four marketplaces in Gazipur, Bangladesh (`0` corrupt files; severe class imbalance ranging from `3,240` images for *Rui* to `44` images for *Shorputi*).
-- **Data Fetching & Pre-resizing:**
-  ```bash
-  python -m src.data_download
-  ```
-  Raw dataset files are gitignored (`data/`, `FreshWaterFishBD-28*/`, `*.zip`).
+Built as the final capstone project for the SICIP Machine Learning & Deep Learning Certification (Advanced Training on Semiconductor and ICT Technology, BRAC University).
 
-## 3. Leakage-Free Evaluation Protocol
-1. **Perceptual-Hash Deduplication Before Splitting (`src/make_splits.py`):**
-   - Computed SHA-256 and 64-bit perceptual hashes (`imagehash.phash`, Hamming threshold `<= 6`) across all 31,606 images.
-   - Identified **3,234 multi-image duplicate/near-duplicate groups** covering **11,605 images** (plus **1 exact cross-class duplicate**: `Grass Carp (363).jpg` and `Mrigal (149).jpg`).
-   - All images belonging to the same duplicate group are locked into the **same split** so zero near-duplicates leak across `train`, `val`, and `test`.
-2. **Strict 70 / 15 / 15 Splits (`artifacts/splits/`, hash `b2284bc40731b4f8`):**
-   - `train.csv`: **22,124** images (parameter optimization, Stage A probes, class weights)
-   - `val.csv`: **4,742** images (backbone ranking, Stage B depth selection, Stage C ablations, ONNX threshold calibration)
-   - `test.csv`: **4,740** images (never touched during development; evaluated **once** via `python -m src.evaluate --final` only after freezing and committing `artifacts/final_selection.yaml`).
+Sorting look-alike species such as Rui, Katla and Mrigal by eye is slow and error-prone. FishLens takes an RGB fish photo and returns the top predicted species with English, Bangla and scientific names, confidence scores, a "Not sure" warning for low-confidence inputs, and Grad-CAM heatmaps showing which parts of the fish drove the prediction.
 
-## 4. Methodology & Architecture
+---
 
-Three-stage validation-driven methodology:
-- **Stage A (Frozen Feature Study):** Extracted embeddings once for `train` and `val` across 6 pretrained backbones (`resnet50`, `efficientnet_b0`, `mobilenetv3_large_100`, `convnext_tiny`, `vit_base_patch16_224`, `swin_tiny_patch4_window7_224`) and evaluated Linear Probe, k-NN (`k=5`), and a small MLP head.
-- **Stage B (Fine-Tuning Depth Study):** Selected the top 3 backbones mixing CNN & ViT (`vit_base_patch16_224`, `mobilenetv3_large_100`, `efficientnet_b0`) and compared `partial` (last 2 blocks/stages) vs `full` (head warmup + full network update) fine-tuning.
-- **Stage C (Custom Architecture Design):**
-  - Replaced the linear head on the Stage B winner (`vit_base_patch16_224`) with **`FishLensHead`** (`Linear -> BatchNorm1d -> GELU -> Dropout -> Linear(28)`) and compared `avg` vs `AttentionPool`.
-  - Built **`FishLensFusion`** pairing the best CNN (`efficientnet_b0` + `GeMPool2d`) and best ViT (`vit_base_patch16_224` + `AttentionPool`) via `concat`, `gated`, and `cross_attn` fusion.
+## ✨ Highlights
 
-```
-                 input image (224x224)
-                    /            \
-     CNN branch (EfficientNet-B0) ViT branch (ViT-B/16)
-            |                        |
-       GeM pooling             Attention pooling
-             \                      /
-          fusion (concat | gated | cross-attention)   <-- Stage C Dual-Branch
-                        |
-                        v
-     Selected Winner (Stage C Single-Branch):
-     ViT-B/16 (full fine-tune) -> Avg Token Pool
-                        |
-     Linear(768->512) -> BN -> GELU -> Dropout(0.3) -> Linear(512->28)
-                        |
-               softmax over 28 species
-```
-
-## 5. Setup & Commands
-
-```bash
-# 1. Create environment and install dependencies
-python -m venv .venv
-.venv\Scripts\activate
-pip install -r requirements.txt
-
-# 2. Fetch/pre-resize data and generate deduplicated splits
-python -m src.data_download
-python -m src.make_splits
-
-# 3. Stage A: Frozen feature extraction and probes (train + val only)
-python -m src.extract_features --backbone all
-python -m src.train_probe --backbone all --classifier all
-
-# 4. Stage B & C: Fine-tuning depth study, FishLensHead & FishLensFusion ablations
-python -m src.run_stage_bc --epochs 10 --batch-size 48
-
-# 5. Export INT8 ONNX & calibrate validation confidence threshold
-python -m src.export_onnx --checkpoint models/stageC_vit_base_patch16_224_avg_customhead_best.pt --quantize-int8
-
-# 6. Generate Grad-CAM & frozen-vs-fine-tuned t-SNE plots (val only)
-python -m src.explain --checkpoint models/stageC_vit_base_patch16_224_avg_customhead_best.pt
-
-# 7. Final held-out test evaluation (runs once, requires artifacts/final_selection.yaml)
-python -m src.evaluate --final
-
-# 8. CLI single-image inference
-python -m src.predict --input data/processed/Aair/Aair10.jpg
-```
-
-## 6. MLflow Tracking
-
-All 30 runs (18 Stage A + 6 Stage B + 5 Stage C + 1 `final_test`) are logged to `file:./mlruns` under experiment `FishLens` with stage tags (`stage=A`, `B`, `C`, `final_test`), parameters, per-epoch curves, confusion matrices, per-class CSVs, and the deployed INT8 ONNX model (`83.25 MB`).
-
-```bash
-set MLFLOW_ALLOW_FILE_STORE=true
-mlflow ui --backend-store-uri file:./mlruns --host 0.0.0.0 --port 5000
-```
-
-## 7. Course Techniques
-
-| Technique | Where used |
+| | |
 |---|---|
-| Data preprocessing and augmentation | [src/data_download.py](src/data_download.py), [src/dataset.py](src/dataset.py) |
-| Leakage-free train / val / test protocol | [src/make_splits.py](src/make_splits.py), `artifacts/splits/`, [src/evaluate.py](src/evaluate.py) |
-| Transfer learning (ImageNet-pretrained backbones) | [src/models.py](src/models.py), [src/train.py](src/train.py) |
-| Feature extraction with frozen backbones | [src/extract_features.py](src/extract_features.py), [src/train_probe.py](src/train_probe.py) |
-| CNNs (ResNet-50, EfficientNet-B0, MobileNetV3-Large, ConvNeXt-Tiny) | [src/models.py](src/models.py) |
-| Vision Transformers (ViT-B/16, Swin-Tiny) | [src/models.py](src/models.py) |
-| Custom architecture design (`FishLensHead`, `GeMPool2d`, `AttentionPool`, `FishLensFusion`) | [src/models.py](src/models.py) |
-| Fine-tuning strategies (partial vs full + head warm-up) | [src/train.py](src/train.py), [src/run_stage_bc.py](src/run_stage_bc.py) |
-| MLflow experiment tracking | [src/train_probe.py](src/train_probe.py), [src/train.py](src/train.py), [src/evaluate.py](src/evaluate.py) |
-| Model evaluation, Grad-CAM explainability, error analysis | [src/evaluate.py](src/evaluate.py), [src/explain.py](src/explain.py), [notebooks/exploration.ipynb](notebooks/exploration.ipynb) |
-| Model serving with UI (ONNX Runtime + Streamlit) | [app/app.py](app/app.py), [src/predict.py](src/predict.py), [src/export_onnx.py](src/export_onnx.py) |
-| Dockerization | [Dockerfile](Dockerfile), [.dockerignore](.dockerignore) |
-| Reproducible project structure | [configs/](configs/), `artifacts/final_selection.yaml` |
+| **Test Macro-F1** | **0.9984** on 4,740 held-out images (evaluated once) |
+| **Test Top-1 / Top-3 accuracy** | **99.89% / 99.96%** |
+| **Weakest class F1** | 0.9752 (Grass Carp) |
+| **Deployed model** | ViT-B/16 + FishLensHead, INT8 ONNX, **83.25 MB** |
+| **CPU latency** | **74.63 ms / image** (ONNX Runtime) |
+| **Data hygiene** | pHash deduplication before splitting, zero near-duplicate leakage |
+| **Experiments** | 30 MLflow runs across 6 backbones and 3 study stages |
 
-## 8. Experimental Results
+---
 
-### Stage A: Frozen Backbones (Validation Set)
+## 📑 Contents
 
-| Backbone | Linear Val Macro-F1 | k-NN Val Macro-F1 | MLP Val Macro-F1 | Cosine Silhouette |
+- [Dataset](#-dataset)
+- [Leakage-free evaluation protocol](#-leakage-free-evaluation-protocol)
+- [Method](#-method)
+- [Results](#-results)
+- [Quick start](#-quick-start)
+- [Full training pipeline](#-full-training-pipeline)
+- [MLflow tracking](#-mlflow-tracking)
+- [Project structure](#-project-structure)
+- [Course techniques](#-course-techniques)
+- [Limitations and future work](#-limitations-and-future-work)
+- [Acknowledgements](#-acknowledgements)
+
+---
+
+## 📦 Dataset
+
+**[FreshWaterFishBD-28](https://data.mendeley.com/datasets/97vrvc5bf2/1)** (Mendeley Data, DOI `10.17632/97vrvc5bf2.1`, CC BY 4.0, Sajib Bormon & MD Hasan Ahmad, 2026)
+
+- **31,606** RGB images, **28** species, collected at four markets in Gazipur, Bangladesh
+- 448 × 448 originals, 0 corrupt files
+- Heavily imbalanced: from **3,240** images (Rui) down to **44** (Shorputi)
+
+The dataset is **not** committed to this repo. Download and pre-resize it with:
+
+```bash
+python -m src.data_download
+```
+
+Raw data is gitignored (`data/`, `FreshWaterFishBD-28*/`, `*.zip`). Only the split manifests in `artifacts/splits/` are committed, so anyone can rebuild the exact same splits.
+
+---
+
+## 🔒 Leakage-free evaluation protocol
+
+Market photos contain many near-identical shots of the same fish. A random split would let near-duplicates appear in both train and test and inflate the scores, so the splits are built in two steps.
+
+**1. Deduplicate before splitting** (`src/make_splits.py`)
+
+- SHA-256 and 64-bit perceptual hashes (`imagehash.phash`, Hamming distance ≤ 6, including flips and rotations) computed for every image
+- Found **3,234 duplicate / near-duplicate groups** covering **11,605 images**, plus 1 exact cross-class duplicate (`Grass Carp (363).jpg` = `Mrigal (149).jpg`)
+- Groups merged with Union-Find, and every group is locked into a single split
+
+**2. Stratified 70 / 15 / 15 split** (split hash `b2284bc40731b4f8`)
+
+| Split | Images | Used for |
+|---|---|---|
+| `train.csv` | 22,124 | Model training, Stage A probes, class weights |
+| `val.csv` | 4,742 | Backbone ranking, fine-tuning depth, ablations, confidence threshold |
+| `test.csv` | 4,740 | **Touched once**, after the final model was frozen in `artifacts/final_selection.yaml` |
+
+---
+
+## 🧠 Method
+
+Three validation-driven stages:
+
+| Stage | Question | What was done |
+|---|---|---|
+| **A. Frozen features** | Which pretrained backbone gives the best features out of the box? | Embeddings from 6 ImageNet backbones (ResNet-50, EfficientNet-B0, MobileNetV3-Large, ConvNeXt-Tiny, ViT-B/16, Swin-Tiny), scored with Linear, k-NN (k=5) and MLP probes |
+| **B. Fine-tuning depth** | How much of the network should be retrained? | Top 3 backbones (ViT-B/16, MobileNetV3-Large, EfficientNet-B0), **partial** (last 2 blocks) vs **full** fine-tuning with head warm-up |
+| **C. Custom architecture** | Can a better head, pooling or fusion help? | `FishLensHead`, `GeMPool2d`, `AttentionPool`, and `FishLensFusion` (EfficientNet-B0 + ViT-B/16 via concat, gated or cross-attention fusion) |
+
+### Selected architecture
+
+```mermaid
+flowchart LR
+    A["Input image<br/>224 × 224 RGB"] --> B["ViT-B/16<br/>(full fine-tune)"]
+    B --> C["Average token pooling<br/>768-d embedding"]
+    C --> D["FishLensHead<br/>Linear 768→512 · BN · GELU<br/>Dropout 0.3 · Linear 512→28"]
+    D --> E["Softmax<br/>top-k species"]
+    E --> F{"confidence<br/>≥ 0.70?"}
+    F -- yes --> G["Prediction"]
+    F -- no --> H["'Not sure' warning"]
+```
+
+**Training setup:** cross-entropy with inverse-square-root class weights and label smoothing 0.1, AdamW (head lr 3e-4, backbone 0.1×, weight decay 1e-2), 2-epoch warm-up + cosine annealing, batch size 48, mixed precision, early stopping on validation Macro-F1 (patience 5).
+
+**Augmentation:** RandomResizedCrop(224), horizontal flip, ±15° rotation, colour jitter. Val/test use resize + center crop + ImageNet normalisation.
+
+---
+
+## 📊 Results
+
+### Stage A: frozen backbones (validation)
+
+| Backbone | Linear F1 | k-NN F1 | MLP F1 | Cosine silhouette |
 |---|---|---|---|---|
-| `mobilenetv3_large_100` | 0.9899 | 0.9818 | **0.9944** | 0.049 |
-| `vit_base_patch16_224` | **0.9908** | 0.9769 | 0.9942 | 0.004 |
-| `efficientnet_b0` | 0.9887 | **0.9835** | 0.9940 | **0.054** |
-| `convnext_tiny` | 0.9890 | 0.9801 | 0.9929 | 0.023 |
-| `swin_tiny_patch4_window7_224` | 0.9817 | 0.9643 | 0.9910 | 0.004 |
-| `resnet50` | 0.9760 | 0.9684 | 0.9774 | -0.017 |
+| MobileNetV3-Large | 0.9899 | 0.9818 | **0.9944** | 0.049 |
+| ViT-B/16 | **0.9908** | 0.9769 | 0.9942 | 0.004 |
+| EfficientNet-B0 | 0.9887 | **0.9835** | 0.9940 | **0.054** |
+| ConvNeXt-Tiny | 0.9890 | 0.9801 | 0.9929 | 0.023 |
+| Swin-Tiny | 0.9817 | 0.9643 | 0.9910 | 0.004 |
+| ResNet-50 | 0.9760 | 0.9684 | 0.9774 | -0.017 |
 
-### Stage B & Stage C Comparison and Ablations (Validation Set)
+### Stages B and C: fine-tuning and ablations (validation)
 
-| Run / Ablation | Stage | Val Macro-F1 | Val Accuracy | Worst-Class F1 | GPU Latency | Params |
+| Model | Stage | Macro-F1 | Accuracy | Worst-class F1 | GPU latency | Params |
 |---|---|---|---|---|---|---|
-| `vit_base_patch16_224` (`avg + FishLensHead`, full) | C | **1.0000** | **1.0000** | **1.0000** | 7.69 ms | 86.21M |
-| `vit_base_patch16_224` (`AttentionPool + FishLensHead`, full) | C | **1.0000** | **1.0000** | **1.0000** | 7.67 ms | 86.50M |
-| `vit_base_patch16_224` (`avg + Linear`, full) | B | 0.9992 | 0.9994 | 0.9841 | **6.67 ms** | 85.82M |
-| `FishLensFusion` (`concat`: EfficientNet-B0 + ViT-B/16, partial) | C | 0.9984 | 0.9987 | 0.9841 | 18.27 ms | 91.17M |
-| `FishLensFusion` (`gated`: EfficientNet-B0 + ViT-B/16, partial) | C | 0.9981 | 0.9983 | 0.9688 | 20.03 ms | 92.22M |
-| `FishLensFusion` (`cross_attn`: EfficientNet-B0 + ViT-B/16, partial) | C | 0.9978 | 0.9979 | 0.9688 | 22.19 ms | 93.80M |
-| `vit_base_patch16_224` (`avg + Linear`, partial) | B | 0.9977 | 0.9983 | 0.9841 | 6.68 ms | 85.82M |
-| `efficientnet_b0` (`avg + Linear`, partial) | B | 0.9937 | 0.9968 | 0.9466 | 10.83 ms | 4.04M |
-| `mobilenetv3_large_100` (`avg + Linear`, partial) | B | 0.9931 | 0.9954 | 0.9466 | 7.64 ms | 4.24M |
+| **ViT-B/16, avg + FishLensHead, full** ⭐ | C | **1.0000** | **1.0000** | **1.0000** | 7.69 ms | 86.21M |
+| ViT-B/16, AttentionPool + FishLensHead, full | C | **1.0000** | **1.0000** | **1.0000** | 7.67 ms | 86.50M |
+| ViT-B/16, avg + Linear, full | B | 0.9992 | 0.9994 | 0.9841 | **6.67 ms** | 85.82M |
+| FishLensFusion (concat), partial | C | 0.9984 | 0.9987 | 0.9841 | 18.27 ms | 91.17M |
+| FishLensFusion (gated), partial | C | 0.9981 | 0.9983 | 0.9688 | 20.03 ms | 92.22M |
+| FishLensFusion (cross-attn), partial | C | 0.9978 | 0.9979 | 0.9688 | 22.19 ms | 93.80M |
+| ViT-B/16, avg + Linear, partial | B | 0.9977 | 0.9983 | 0.9841 | 6.68 ms | 85.82M |
+| EfficientNet-B0, avg + Linear, partial | B | 0.9937 | 0.9968 | 0.9466 | 10.83 ms | 4.04M |
+| MobileNetV3-Large, avg + Linear, partial | B | 0.9931 | 0.9954 | 0.9466 | 7.64 ms | 4.24M |
 
-![Stage B vs Stage C Comparison](screenshots/training_result.png)
-![Frozen vs Fine-tuned t-SNE](screenshots/tsne_finetuned_comparison.png)
-![Grad-CAM Examples](screenshots/gradcam_examples.png)
+⭐ Selected model. It ties the AttentionPool variant on accuracy with slightly fewer parameters; the fusion models are 2 to 3 times slower without beating it.
 
-### Final Held-Out Test Assessment (`4,740` Test Images, Run Once)
+<p align="center">
+  <img src="screenshots/training_result.png" alt="Stage B vs Stage C comparison" width="85%">
+</p>
 
-- **Selected Model:** `vit_base_patch16_224_avg_custom` (frozen in `artifacts/final_selection.yaml`, INT8 ONNX size `83.25 MB`, CPU latency `74.63 ms/image`, INT8 val Macro-F1 `0.9996`, calibrated confidence threshold `0.70`).
-- **Validation vs Test Comparison:**
-  - **Validation Macro-F1:** `1.0000`
-  - **Test Macro-F1:** **`0.9984`**
-  - **Test Top-1 Accuracy:** **`0.9989`**
-  - **Test Top-3 Accuracy:** **`0.9996`**
-  - **Test Macro Precision / Recall:** **`0.9989`** / **`0.9979`**
-  - **Lowest Class Test F1:** **`0.9752`** (*Grass Carp*, `support=61`)
-- **Aspirational Targets:** Test Macro-F1 >= 0.95 (**MET**: `0.9984`) and Every Class Test F1 >= 0.85 (**MET**: min `0.9752`).
+### Final held-out test (4,740 images, run once)
 
-![Final Test Confusion Matrix](screenshots/test_confusion_matrix.png)
+| Metric | FP32 | INT8 ONNX (deployed) |
+|---|---|---|
+| Macro-F1 | **0.9984** | **0.9985** |
+| Top-1 accuracy | 0.9989 | |
+| Top-3 accuracy | 0.9996 | |
+| Macro precision / recall | 0.9989 / 0.9979 | |
+| Lowest class F1 | 0.9752 (Grass Carp, n=61) | |
+| Size | | 83.25 MB |
+| Latency | 7.69 ms (GPU) | 74.63 ms (CPU) |
 
-## 9. Dockerized Prediction App
+Both targets were met: test Macro-F1 ≥ 0.95 and every class F1 ≥ 0.85. INT8 quantization caused no measurable accuracy loss.
 
-Build and run the lightweight ONNX Runtime Streamlit container (`python:3.11-slim`, no PyTorch inside image):
+<p align="center">
+  <img src="screenshots/test_confusion_matrix.png" alt="Held-out test confusion matrix" width="70%">
+</p>
+
+### What fine-tuning changed
+
+Frozen ViT-B/16 features barely separate the species (silhouette **0.004**). After fine-tuning with FishLensHead the clusters become clean (silhouette **0.714**).
+
+<p align="center">
+  <img src="screenshots/tsne_finetuned_comparison.png" alt="Frozen vs fine-tuned t-SNE" width="85%">
+</p>
+
+### Explainability
+
+Grad-CAM shows the model focusing on the fish body, fins and head rather than the background.
+
+<p align="center">
+  <img src="screenshots/gradcam_examples.png" alt="Grad-CAM examples" width="85%">
+</p>
+
+### Out-of-distribution check
+
+On **747** images of 14 overlapping species from other regions (KU-BD-Fish, Khulna, and BD-Freshwater-Fish, Sylhet / Jessore), top-1 accuracy drops to **56.89%** (top-3 **76.71%**). The near-perfect in-distribution scores reflect the Gazipur capture conditions, not every market. See [Limitations](#-limitations-and-future-work).
+
+---
+
+## 🚀 Quick start
+
+### Option 1: Full web workbench (Docker Compose)
+
+FastAPI backend + Next.js frontend, with single and batch prediction, 8-model consensus comparison, Grad-CAM and feature-map inspection, benchmarks and a 28-species atlas.
+
+```bash
+docker compose up --build
+```
+
+| Service | URL |
+|---|---|
+| Frontend | http://localhost:4000 |
+| Backend API | http://localhost:8000 (health check: `/api/health`) |
+
+### Option 2: Lightweight Streamlit app (Docker)
+
+ONNX Runtime only, `python:3.11-slim`, no PyTorch in the image.
 
 ```bash
 docker build -t fishlens-app:1.0 .
 docker run -p 8501:8501 fishlens-app:1.0
 ```
 
-Or run locally without Docker:
+Open http://localhost:8501 and upload a `.jpg` or `.png` fish photo.
+
+### Option 3: Run locally
 
 ```bash
+pip install -r requirements-app.txt
 streamlit run app/app.py
 ```
 
-Then open `http://localhost:8501` and upload a fish photo (`.jpg`/`.png`) to inspect top-3 species predictions (English, Bangla, scientific name) and confidence scores.
+### Single-image prediction from the CLI
 
-## 10. Limitations & Future Improvements
-- **Dataset domain shift:** All 31,606 images were captured at four marketplaces in Gazipur under controlled square crops (`448x448`); real-world phone photos with cluttered backgrounds, ice/water glare, or partial occlusion may drop confidence.
-- **Small minority classes:** *Shorputi* (`44` total, `6` test) and *Shing* (`60` total, `9` test) have very small held-out test supports; collecting more diverse market photos for rare species will improve statistical certainty.
-- **Model footprint vs mobile speed:** INT8 quantized ViT-B/16 (`83.25 MB`, `74.63 ms` CPU) meets the `<100 MB` limit, while a lightweight `EfficientNet-B0` (`~16 MB`) could be used for ultra-low-power edge devices.
+```bash
+python -m src.predict --input data/processed/Aair/Aair10.jpg
+```
 
-## 11. Final Report & Visual Proof Pack
-- Detailed written report: [final_report.md](final_report.md)
-- Comprehensive visual charts, 4,740-image ONNX prediction logs, all 28 species & 10 worst-case prediction cards, and multi-page PDF: [results/FishLens_Comprehensive_Results_Report.pdf](results/FishLens_Comprehensive_Results_Report.pdf)
+---
+
+## 🔁 Full training pipeline
+
+```bash
+# 1. Environment
+python -m venv .venv
+.venv\Scripts\activate          # Windows
+# source .venv/bin/activate     # macOS / Linux
+pip install -r requirements.txt
+
+# 2. Data and deduplicated splits
+python -m src.data_download
+python -m src.make_splits
+
+# 3. Stage A: frozen features and probes (train + val only)
+python -m src.extract_features --backbone all
+python -m src.train_probe --backbone all --classifier all
+
+# 4. Stages B and C: fine-tuning depth, FishLensHead and FishLensFusion ablations
+python -m src.run_stage_bc --epochs 10 --batch-size 48
+
+# 5. Export INT8 ONNX and calibrate the confidence threshold on val
+python -m src.export_onnx --checkpoint models/stageC_vit_base_patch16_224_avg_customhead_best.pt --quantize-int8
+
+# 6. Grad-CAM and frozen vs fine-tuned t-SNE (val only)
+python -m src.explain --checkpoint models/stageC_vit_base_patch16_224_avg_customhead_best.pt
+
+# 7. Final held-out test evaluation (runs once, needs artifacts/final_selection.yaml)
+python -m src.evaluate --final
+```
+
+---
+
+## 📈 MLflow tracking
+
+All **30 runs** (18 Stage A, 6 Stage B, 5 Stage C, 1 `final_test`) are logged to `./mlruns` under the `FishLens` experiment, tagged by stage, with parameters, per-epoch curves, confusion matrices, per-class reports and the deployed ONNX model. The `mlruns/` folder is committed as training evidence.
+
+```bash
+# Windows
+set MLFLOW_ALLOW_FILE_STORE=true
+# macOS / Linux
+# export MLFLOW_ALLOW_FILE_STORE=true
+
+mlflow ui --backend-store-uri file:./mlruns --host 0.0.0.0 --port 5000
+```
+
+Then open http://localhost:5000.
+
+---
+
+## 🗂️ Project structure
+
+```
+FishLens/
+├── src/                    # Pipeline: data_download, make_splits, dataset, models,
+│                           # extract_features, train_probe, train, run_stage_bc,
+│                           # evaluate, explain, export_onnx, predict
+├── app/                    # Streamlit app (ONNX Runtime)
+├── backend/                # FastAPI multi-model REST API
+├── frontend/               # Next.js workbench
+├── configs/                # Configs and species names (EN / BN / scientific)
+├── artifacts/              # Split manifests, final_selection.yaml
+├── models/                 # Exported ONNX / PyTorch weights
+├── mlruns/                 # MLflow tracking (committed)
+├── results/                # Evaluation outputs and reports
+├── screenshots/            # Figures used in this README
+├── notebooks/              # Exploration notebook
+├── Dockerfile              # Streamlit + ONNX image
+├── docker-compose.yml      # FastAPI + Next.js stack
+├── requirements.txt        # Training
+├── requirements-app.txt    # Streamlit app
+├── requirements-backend.txt# FastAPI backend
+└── final_report.md
+```
+
+---
+
+## 🎓 Course techniques
+
+| Technique | Where |
+|---|---|
+| Data preprocessing and augmentation | [`src/data_download.py`](src/data_download.py), [`src/dataset.py`](src/dataset.py) |
+| Leakage-free train / val / test protocol | [`src/make_splits.py`](src/make_splits.py), `artifacts/splits/`, [`src/evaluate.py`](src/evaluate.py) |
+| Transfer learning (ImageNet backbones) | [`src/models.py`](src/models.py), [`src/train.py`](src/train.py) |
+| Frozen feature extraction and probes | [`src/extract_features.py`](src/extract_features.py), [`src/train_probe.py`](src/train_probe.py) |
+| CNNs and Vision Transformers | [`src/models.py`](src/models.py) |
+| Custom architecture (`FishLensHead`, `GeMPool2d`, `AttentionPool`, `FishLensFusion`) | [`src/models.py`](src/models.py) |
+| Fine-tuning strategies (partial vs full, head warm-up) | [`src/train.py`](src/train.py), [`src/run_stage_bc.py`](src/run_stage_bc.py) |
+| MLflow experiment tracking | [`src/train_probe.py`](src/train_probe.py), [`src/train.py`](src/train.py), [`src/evaluate.py`](src/evaluate.py) |
+| Evaluation, Grad-CAM, error analysis | [`src/evaluate.py`](src/evaluate.py), [`src/explain.py`](src/explain.py), [`notebooks/exploration.ipynb`](notebooks/exploration.ipynb) |
+| INT8 ONNX export and serving | [`src/export_onnx.py`](src/export_onnx.py), [`src/predict.py`](src/predict.py), [`app/app.py`](app/app.py), [`backend/`](backend/) |
+| Dockerization | [`Dockerfile`](Dockerfile), [`docker-compose.yml`](docker-compose.yml), [`.dockerignore`](.dockerignore) |
+
+---
+
+## ⚠️ Limitations and future work
+
+**Limitations**
+
+- **Domain shift.** All training images come from four Gazipur markets as clean square crops. On images from other regions accuracy falls to 56.89% top-1, and cluttered backgrounds, glare or partial occlusion can lower confidence further.
+- **Rare classes.** Shorputi (44 images, 6 in test) and Shing (60 images, 9 in test) have very small test sets, so their scores are less certain.
+- **Model size.** The INT8 ViT-B/16 fits the 100 MB limit but is heavy for low-power devices, and running all 8 models in consensus mode is slow on CPU-only hosts.
+
+**Next steps**
+
+- Collect more varied photos (home, field, other markets), especially for rare species, and add stronger domain-generalization augmentation
+- Segment or crop the fish before classification to reduce background bias
+- Benchmark a lightweight INT8 EfficientNet-B0 (~16 MB) for mobile and edge use
+- Add quantitative checks of Grad-CAM quality (deletion / insertion tests)
+
+---
+
+## 🙏 Acknowledgements
+
+- Dataset: Sajib Bormon and MD Hasan Ahmad, *FreshWaterFishBD-28: A Dataset of 28 Freshwater Fish Species in Bangladesh*, Mendeley Data, 2026. DOI [10.17632/97vrvc5bf2.1](https://doi.org/10.17632/97vrvc5bf2.1) (CC BY 4.0)
+- Out-of-distribution benchmark: KU-BD-Fish and BD-Freshwater-Fish datasets
+- Pretrained backbones via [timm](https://github.com/huggingface/pytorch-image-models)
+- SICIP Machine Learning & Deep Learning Certification, BRAC University
+
+📄 Full write-up: [`final_report.md`](final_report.md) · Visual results pack: [`results/FishLens_Comprehensive_Results_Report.pdf`](results/FishLens_Comprehensive_Results_Report.pdf)
+
+---
+
+**Author:** Tarek Alam Bhuiyan
