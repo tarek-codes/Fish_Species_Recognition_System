@@ -1,0 +1,132 @@
+@import "tailwindcss";
+
+@theme {
+  /* Riverine Field-Lab Surface Tokens */
+  --color-canvas: #f4f7f6;
+  --color-panel: #ffffff;
+  --color-subtle: #ebf1f0;
+  --color-surface-hover: #e2ecea;
+
+  /* Mineral Ink Tokens (all >= 4.5:1 on white) */
+  --color-ink: #0e1f21;
+  --color-ink-secondary: #435a5e;
+  --color-ink-tertiary: #5d7478;
+
+  /* Structural Borders */
+  --color-line: #dde6e4;
+  --color-line-strong: #c2d2cf;
+
+  /* Domain Accents */
+  --color-brand: #0b6e69;
+  --color-brand-hover: #085652;
+  --color-brand-tint: #e6f4f3;
+  --color-brand-line: #a7d9d4;
+
+  --color-compare: #1d4ed8;
+  --color-compare-hover: #1e40af;
+  --color-compare-tint: #eff6ff;
+  --color-compare-line: #bfdbfe;
+
+  /* Semantic States */
+  --color-agree: #157347;
+  --color-agree-bg: #ecfdf3;
+  --color-agree-line: #abefc6;
+
+  --color-warn: #a15c07;
+  --color-warn-bg: #fffbeb;
+  --color-warn-line: #fde68a;
+
+  --color-danger: #b42318;
+  --color-danger-bg: #fef3f2;
+  --color-danger-line: #fecdca;
+
+  /* Font Stacks */
+  --font-sans: var(--font-sans-ui), system-ui, -apple-system, sans-serif;
+  --font-serif: var(--font-serif-latin), Georgia, serif;
+  --font-mono: var(--font-mono-data), ui-monospace, monospace;
+}
+
+/* Browser Surface Theming */
+html {
+  color-scheme: light;
+  scroll-behavior: smooth;
+  background-color: #f4f7f6;
+  color: #0e1f21;
+}
+
+body {
+  background-color: #f4f7f6;
+  color: #0e1f21;
+  font-family: var(--font-sans-ui), system-ui, -apple-system, sans-serif;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+}
+
+::selection {
+  background-color: #bfe6e2;
+  color: #09181a;
+}
+
+input,
+textarea,
+select {
+  caret-color: #0b6e69;
+}
+
+:focus-visible {
+  outline: 2px solid #0b6e69;
+  outline-offset: 2px;
+}
+
+.tabular-data {
+  font-variant-numeric: tabular-nums;
+}
+
+.font-binomial {
+  font-family: var(--font-serif-latin), Georgia, serif;
+  font-style: italic;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f4f7f6;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c5d4d1;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9eb5b1;
+}
+
+@keyframes pulse-mineral {
+  0%,
+  100% {
+    opacity: 0.55;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.skeleton-bar {
+  background-color: #ebf1f0;
+  animation: pulse-mineral 1.4s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

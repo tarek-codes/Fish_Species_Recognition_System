@@ -1,0 +1,152 @@
+{
+  "dataset_name": "KU-BD-Fish (Khulna) + BD-Freshwater-Fish (Sylhet/Jessore)",
+  "total_images": 747,
+  "num_overlapping_species": 14,
+  "top1_accuracy": 0.5689,
+  "top3_accuracy": 0.7671,
+  "macro_f1": 0.3805,
+  "model_comparison": [
+    {
+      "model": "ViT-B/16 INT8 ONNX (Deployed)",
+      "ood_top1": 0.5689424364123159,
+      "ood_top3": 0.7670682730923695
+    },
+    {
+      "model": "ViT-B/16 + FishLensHead (FP32)",
+      "ood_top1": 0.5783132530120482,
+      "ood_top3": 0.7617135207496654
+    },
+    {
+      "model": "FishLensFusion Concat",
+      "ood_top1": 0.4926372155287818,
+      "ood_top3": 0.7228915662650602
+    },
+    {
+      "model": "EfficientNet-B0 Partial",
+      "ood_top1": 0.41767068273092367,
+      "ood_top3": 0.6412315930388219
+    }
+  ],
+  "per_class": [
+    {
+      "ood_class": "Boyal",
+      "mapped_class": "Boal",
+      "n": 42,
+      "correct": 42,
+      "accuracy": 1.0,
+      "mean_conf_pct": 73.52
+    },
+    {
+      "ood_class": "Freshwater Shark",
+      "mapped_class": "Boal",
+      "n": 50,
+      "correct": 50,
+      "accuracy": 1.0,
+      "mean_conf_pct": 80.33
+    },
+    {
+      "ood_class": "Pangas",
+      "mapped_class": "Pangas",
+      "n": 43,
+      "correct": 43,
+      "accuracy": 1.0,
+      "mean_conf_pct": 81.32
+    },
+    {
+      "ood_class": "Ilish",
+      "mapped_class": "Ilish",
+      "n": 52,
+      "correct": 51,
+      "accuracy": 0.9808,
+      "mean_conf_pct": 51.99
+    },
+    {
+      "ood_class": "Katla",
+      "mapped_class": "Katla",
+      "n": 50,
+      "correct": 47,
+      "accuracy": 0.94,
+      "mean_conf_pct": 70.38
+    },
+    {
+      "ood_class": "Rui",
+      "mapped_class": "Rui",
+      "n": 44,
+      "correct": 37,
+      "accuracy": 0.8409,
+      "mean_conf_pct": 65.74
+    },
+    {
+      "ood_class": "Silver",
+      "mapped_class": "Silver Carp",
+      "n": 42,
+      "correct": 34,
+      "accuracy": 0.8095,
+      "mean_conf_pct": 90.8
+    },
+    {
+      "ood_class": "Pabda",
+      "mapped_class": "Pabda",
+      "n": 55,
+      "correct": 36,
+      "accuracy": 0.6545,
+      "mean_conf_pct": 36.98
+    },
+    {
+      "ood_class": "Mrigel",
+      "mapped_class": "Mrigel",
+      "n": 73,
+      "correct": 46,
+      "accuracy": 0.6301,
+      "mean_conf_pct": 62.59
+    },
+    {
+      "ood_class": "Koi",
+      "mapped_class": "Koi",
+      "n": 41,
+      "correct": 23,
+      "accuracy": 0.561,
+      "mean_conf_pct": 40.62
+    },
+    {
+      "ood_class": "Shing",
+      "mapped_class": "Shing",
+      "n": 61,
+      "correct": 16,
+      "accuracy": 0.2623,
+      "mean_conf_pct": 38.24
+    },
+    {
+      "ood_class": "Long-whiskered Catfish",
+      "mapped_class": "Aair",
+      "n": 50,
+      "correct": 0,
+      "accuracy": 0.0,
+      "mean_conf_pct": 93.69
+    },
+    {
+      "ood_class": "Sorputi",
+      "mapped_class": "Shorputi",
+      "n": 30,
+      "correct": 0,
+      "accuracy": 0.0,
+      "mean_conf_pct": 38.66
+    },
+    {
+      "ood_class": "Taki",
+      "mapped_class": "Taki",
+      "n": 71,
+      "correct": 0,
+      "accuracy": 0.0,
+      "mean_conf_pct": 40.73
+    },
+    {
+      "ood_class": "Telapia",
+      "mapped_class": "Telapiya",
+      "n": 43,
+      "correct": 0,
+      "accuracy": 0.0,
+      "mean_conf_pct": 84.38
+    }
+  ]
+}

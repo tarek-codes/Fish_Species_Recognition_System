@@ -1,0 +1,14 @@
+artifact_uri: file:./mlruns/851205657805992219/53d167a5d4104a47826936fcc220f49a/artifacts
+end_time: 1795657947093
+entry_point_name: ''
+experiment_id: '851205657805992219'
+lifecycle_stage: active
+run_id: 53d167a5d4104a47826936fcc220f49a
+run_name: final_test_vit_base_patch16_224_avg_custom
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1795657946841
+status: 3
+tags: []
+user_id: faisa

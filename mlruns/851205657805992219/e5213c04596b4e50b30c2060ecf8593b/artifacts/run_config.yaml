@@ -1,0 +1,52 @@
+project:
+  name: FishLens
+  seed: 42
+  num_classes: 28
+  experiment_name: FishLens
+  mlflow_tracking_uri: file:./mlruns
+paths:
+  raw_dataset_dir: FreshWaterFishBD-28 A Dataset of 28 Freshwater Fis/FreshWaterFishBD
+  processed_dir: data/processed
+  splits_dir: artifacts/splits
+  features_dir: artifacts/features
+  models_dir: models
+  screenshots_dir: screenshots
+  species_names_file: configs/species_names.json
+  final_selection_file: artifacts/final_selection.yaml
+data:
+  short_side_resize: 256
+  image_size: 224
+  train_ratio: 0.7
+  val_ratio: 0.15
+  test_ratio: 0.15
+  phash_threshold: 6
+  use_dihedral_dedup: true
+  num_workers: 6
+backbones:
+- resnet50
+- efficientnet_b0
+- mobilenetv3_large_100
+- convnext_tiny
+- vit_base_patch16_224
+- swin_tiny_patch4_window7_224
+training:
+  backbone: vit_base_patch16_224
+  stage: B
+  unfreeze_mode: full
+  unfrozen_blocks: 2
+  head_type: linear
+  pooling_type: avg
+  fusion_type: none
+  cnn_backbone: convnext_tiny
+  vit_backbone: swin_tiny_patch4_window7_224
+  epochs: 10
+  warmup_epochs: 1
+  batch_size: 48
+  lr: 0.0002
+  backbone_lr_mult: 0.1
+  weight_decay: 0.01
+  dropout: 0.3
+  label_smoothing: 0.1
+  use_class_weights: true
+  early_stopping_patience: 4
+  amp: true

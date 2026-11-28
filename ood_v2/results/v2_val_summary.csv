@@ -1,0 +1,3 @@
+model,backbone,image_size,checkpoint,val_macro_f1,val_accuracy,val_top3_accuracy,val_macro_precision,val_macro_recall,val_lowest_class_f1
+v2_convnext_tiny_img288,convnext_tiny,288,F:\all PROJECTS\tarek er project\ood_v2\models\v2_convnext_tiny_img288_best.pt,0.9986544888404183,0.9991564740615774,1.0,0.9985516432149887,0.9987837439782903,0.9841269841269841
+v2_vit_base_patch16_224_img224,vit_base_patch16_224,224,F:\all PROJECTS\tarek er project\ood_v2\models\v2_vit_base_patch16_224_img224_best.pt,0.9983025284862667,0.9987347110923661,1.0,0.9981232219711481,0.9984861306410947,0.967741935483871

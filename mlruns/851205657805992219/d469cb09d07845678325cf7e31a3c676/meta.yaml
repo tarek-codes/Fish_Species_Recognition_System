@@ -1,0 +1,14 @@
+artifact_uri: file:./mlruns/851205657805992219/d469cb09d07845678325cf7e31a3c676/artifacts
+end_time: 1795644736285
+entry_point_name: ''
+experiment_id: '851205657805992219'
+lifecycle_stage: active
+run_id: d469cb09d07845678325cf7e31a3c676
+run_name: stageA_swin_tiny_patch4_window7_224_knn
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1795644735818
+status: 3
+tags: []
+user_id: faisa

@@ -1,0 +1,9 @@
+artifact_location: file:./mlruns/851205657805992219
+creation_time: 1795644583436
+effective_trace_archival_retention: null
+experiment_id: '851205657805992219'
+last_update_time: 1795644583436
+lifecycle_stage: active
+name: FishLens
+trace_location: null
+workspace: default

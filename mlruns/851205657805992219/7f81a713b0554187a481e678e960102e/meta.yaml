@@ -1,0 +1,14 @@
+artifact_uri: file:./mlruns/851205657805992219/7f81a713b0554187a481e678e960102e/artifacts
+end_time: 1795649221293
+entry_point_name: ''
+experiment_id: '851205657805992219'
+lifecycle_stage: active
+run_id: 7f81a713b0554187a481e678e960102e
+run_name: stageB_mobilenetv3_large_100_full
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1795648781114
+status: 3
+tags: []
+user_id: faisa

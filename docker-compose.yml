@@ -1,0 +1,49 @@
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+      args:
+        # Use CPU wheels by default; set TORCH_INDEX_URL=https://download.pytorch.org/whl/cu124 for GPU builds
+        TORCH_INDEX_URL: ${TORCH_INDEX_URL:-https://download.pytorch.org/whl/cpu}
+    image: fishlens-backend:latest
+    container_name: fishlens-backend
+    ports:
+      - "8000:8000"
+    volumes:
+      # Mount local model weights (ONNX + Stage B/C .pt + OOD v2 .pt) without baking multi-GB checkpoints into the image
+      - ./models:/app/models:ro
+      - ./ood_v2/models:/app/ood_v2/models:ro
+      - ./results:/app/results:ro
+      - ./artifacts/splits:/app/artifacts/splits:ro
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      args:
+        NEXT_PUBLIC_API_URL: ${NEXT_PUBLIC_API_URL:-http://localhost:8000}
+    image: fishlens-frontend:latest
+    container_name: fishlens-frontend
+    ports:
+      - "4000:4000"
+    depends_on:
+      backend:
+        condition: service_healthy
+    restart: unless-stopped
+
+  # Optional single-model lightweight Streamlit UI:
+  # Run with: docker compose --profile streamlit up --build
+  streamlit:
+    profiles: ["streamlit"]
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: fishlens-streamlit:latest
+    container_name: fishlens-streamlit
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./models:/app/models:ro
+    restart: unless-stopped

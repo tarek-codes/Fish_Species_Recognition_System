@@ -1,0 +1,36 @@
+# Datasets and large local caches
+data/
+!data/.gitkeep
+FreshWaterFishBD-28*/
+*.zip
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.cache/
+.ipynb_checkpoints/
+
+# Model checkpoints and extracted features
+models/*
+!models/.gitkeep
+ood_v2/models/
+artifacts/features/
+
+# Private credentials
+.env
+.env.*
+!.env.example
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Next.js frontend build artifacts
+frontend/node_modules/
+frontend/.next/
+frontend/out/

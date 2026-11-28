@@ -1,0 +1,14 @@
+artifact_uri: file:./mlruns/851205657805992219/75ee9723d9de4cb6a8108131ac830d5d/artifacts
+end_time: 1795656104937
+entry_point_name: ''
+experiment_id: '851205657805992219'
+lifecycle_stage: active
+run_id: 75ee9723d9de4cb6a8108131ac830d5d
+run_name: stageC_fusion_gated
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1795654923995
+status: 3
+tags: []
+user_id: faisa

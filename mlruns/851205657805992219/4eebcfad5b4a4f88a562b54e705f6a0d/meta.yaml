@@ -1,0 +1,14 @@
+artifact_uri: file:./mlruns/851205657805992219/4eebcfad5b4a4f88a562b54e705f6a0d/artifacts
+end_time: 1795644600605
+entry_point_name: ''
+experiment_id: '851205657805992219'
+lifecycle_stage: active
+run_id: 4eebcfad5b4a4f88a562b54e705f6a0d
+run_name: stageA_resnet50_linear
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1795644600136
+status: 3
+tags: []
+user_id: faisa

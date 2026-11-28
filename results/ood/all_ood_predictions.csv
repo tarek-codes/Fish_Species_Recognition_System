@@ -1,0 +1,748 @@
+source_dataset,ood_label,mapped_label,path,pred_top1,pred_top1_conf,pred_top2,pred_top2_conf,pred_top3,pred_top3_conf,top1_correct,top3_hit,below_threshold_uncertain
+KU-BD-Fish (Khulna),Boyal,Boal,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Boal\Boyal 1.png,Boal,0.74319,Shing,0.034477,Shorputi,0.027345,True,True,False
+KU-BD-Fish (Khulna),Boyal,Boal,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Boal\Boyal 10.png,Boal,0.718127,Shing,0.033957,Shorputi,0.032256,True,True,False
+KU-BD-Fish (Khulna),Boyal,Boal,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Boal\Boyal 11.png,Boal,0.703117,Shing,0.043309,Shorputi,0.028259,True,True,False
+KU-BD-Fish (Khulna),Boyal,Boal,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Boal\Boyal 12.png,Boal,0.77741,Shing,0.027859,Shorputi,0.023257,True,True,False
+KU-BD-Fish (Khulna),Boyal,Boal,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Boal\Boyal 13.png,Boal,0.36733,Shol,0.134715,Shing,0.078159,True,True,True
+KU-BD-Fish (Khulna),Boyal,Boal,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Boal\Boyal 14.png,Boal,0.726565,Shing,0.034638,Shorputi,0.029248,True,True,False
+KU-BD-Fish (Khulna),Boyal,Boal,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Boal\Boyal 15.png,Boal,0.726777,Shing,0.035267,Shorputi,0.028867,True,True,False
+KU-BD-Fish (Khulna),Boyal,Boal,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Boal\Boyal 16.png,Boal,0.690039,Shing,0.035121,Shorputi,0.03306,True,True,True
+KU-BD-Fish (Khulna),Boyal,Boal,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Boal\Boyal 17.png,Boal,0.666654,Shing,0.036698,Shol,0.034816,True,True,True
+KU-BD-Fish (Khulna),Boyal,Boal,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Boal\Boyal 18.png,Boal,0.67486,Shing,0.036309,Shorputi,0.033283,True,True,True
+KU-BD-Fish (Khulna),Boyal,Boal,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Boal\Boyal 19.png,Boal,0.712815,Shing,0.041407,Shorputi,0.02805,True,True,False
+KU-BD-Fish (Khulna),Boyal,Boal,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Boal\Boyal 2.png,Boal,0.797128,Shorputi,0.023068,Shing,0.022783,True,True,False
+KU-BD-Fish (Khulna),Boyal,Boal,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Boal\Boyal 20.png,Boal,0.785992,Shorputi,0.025894,Shing,0.024232,True,True,False
+KU-BD-Fish (Khulna),Boyal,Boal,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Boal\Boyal 21.png,Boal,0.403301,Shol,0.09758,Tarabaim,0.054143,True,True,True
+KU-BD-Fish (Khulna),Boyal,Boal,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Boal\Boyal 22.png,Boal,0.444946,Shol,0.094637,Shing,0.050398,True,True,True
+KU-BD-Fish (Khulna),Boyal,Boal,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Boal\Boyal 3.png,Boal,0.58367,Shol,0.092089,Shorputi,0.042328,True,True,True
+KU-BD-Fish (Khulna),Boyal,Boal,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Boal\Boyal 4.png,Boal,0.803573,Shing,0.024311,Shorputi,0.021159,True,True,False
+KU-BD-Fish (Khulna),Boyal,Boal,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Boal\Boyal 5.png,Boal,0.813076,Shing,0.025144,Shorputi,0.022493,True,True,False
+KU-BD-Fish (Khulna),Boyal,Boal,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Boal\Boyal 6.png,Boal,0.739984,Shing,0.037554,Shorputi,0.029767,True,True,False
+KU-BD-Fish (Khulna),Boyal,Boal,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Boal\Boyal 7.png,Boal,0.809628,Shing,0.024972,Shorputi,0.02127,True,True,False
+KU-BD-Fish (Khulna),Boyal,Boal,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Boal\Boyal 8.png,Boal,0.502044,Shing,0.0862,Black Roi,0.072411,True,True,True
+KU-BD-Fish (Khulna),Boyal,Boal,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Boal\Boyal 9.png,Boal,0.832314,Shing,0.021335,Shorputi,0.020253,True,True,False
+KU-BD-Fish (Khulna),Boyal,Boal,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Boal\Boyal_1.jpeg,Boal,0.819767,Shing,0.024147,Shorputi,0.020725,True,True,False
+KU-BD-Fish (Khulna),Boyal,Boal,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Boal\Boyal_10.jpeg,Boal,0.754435,Black Roi,0.054018,Shing,0.041789,True,True,False
+KU-BD-Fish (Khulna),Boyal,Boal,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Boal\Boyal_11.jpeg,Boal,0.783379,Shing,0.035044,Shorputi,0.022956,True,True,False
+KU-BD-Fish (Khulna),Boyal,Boal,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Boal\Boyal_12.jpeg,Boal,0.852489,Shing,0.034066,Shorputi,0.017922,True,True,False
+KU-BD-Fish (Khulna),Boyal,Boal,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Boal\Boyal_13.jpeg,Boal,0.596265,Shing,0.151236,Black Roi,0.077824,True,True,True
+KU-BD-Fish (Khulna),Boyal,Boal,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Boal\Boyal_14.jpeg,Boal,0.838146,Shing,0.022667,Shorputi,0.018449,True,True,False
+KU-BD-Fish (Khulna),Boyal,Boal,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Boal\Boyal_15.jpeg,Boal,0.820384,Shing,0.029788,Shorputi,0.020506,True,True,False
+KU-BD-Fish (Khulna),Boyal,Boal,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Boal\Boyal_16.jpeg,Boal,0.834804,Shing,0.031071,Shorputi,0.019229,True,True,False
+KU-BD-Fish (Khulna),Boyal,Boal,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Boal\Boyal_17.jpeg,Boal,0.870581,Shing,0.021834,Shorputi,0.016621,True,True,False
+KU-BD-Fish (Khulna),Boyal,Boal,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Boal\Boyal_18.jpeg,Boal,0.564344,Shing,0.124714,Black Roi,0.040402,True,True,True
+KU-BD-Fish (Khulna),Boyal,Boal,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Boal\Boyal_19.jpeg,Boal,0.838958,Shorputi,0.020449,Shing,0.018666,True,True,False
+KU-BD-Fish (Khulna),Boyal,Boal,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Boal\Boyal_2.jpeg,Boal,0.749652,Shing,0.035141,Shorputi,0.025736,True,True,False
+KU-BD-Fish (Khulna),Boyal,Boal,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Boal\Boyal_20.jpeg,Boal,0.737551,Shing,0.071256,Shorputi,0.026431,True,True,False
+KU-BD-Fish (Khulna),Boyal,Boal,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Boal\Boyal_3.jpeg,Boal,0.832446,Shorputi,0.021068,Shing,0.017971,True,True,False
+KU-BD-Fish (Khulna),Boyal,Boal,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Boal\Boyal_4.jpeg,Boal,0.817802,Shing,0.037128,Shorputi,0.018556,True,True,False
+KU-BD-Fish (Khulna),Boyal,Boal,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Boal\Boyal_5.jpeg,Boal,0.805325,Shing,0.033851,Shorputi,0.020443,True,True,False
+KU-BD-Fish (Khulna),Boyal,Boal,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Boal\Boyal_6.jpeg,Boal,0.822563,Shing,0.037136,Shorputi,0.018579,True,True,False
+KU-BD-Fish (Khulna),Boyal,Boal,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Boal\Boyal_7.jpeg,Boal,0.822485,Shing,0.028749,Shorputi,0.020058,True,True,False
+KU-BD-Fish (Khulna),Boyal,Boal,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Boal\Boyal_8.jpeg,Boal,0.835971,Shing,0.027239,Shorputi,0.020269,True,True,False
+KU-BD-Fish (Khulna),Boyal,Boal,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Boal\Boyal_9.jpeg,Boal,0.858731,Shing,0.027184,Shorputi,0.016835,True,True,False
+KU-BD-Fish (Khulna),Ilish,Ilish,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Ilish\Ilish 1.png,Ilish,0.655243,Mrigel,0.038252,Shorputi,0.037069,True,True,True
+KU-BD-Fish (Khulna),Ilish,Ilish,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Ilish\Ilish 10.png,Ilish,0.765038,Shorputi,0.030441,Black Roi,0.028707,True,True,False
+KU-BD-Fish (Khulna),Ilish,Ilish,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Ilish\Ilish 11.png,Ilish,0.558566,Shorputi,0.051207,Shing,0.045306,True,True,True
+KU-BD-Fish (Khulna),Ilish,Ilish,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Ilish\Ilish 12.png,Ilish,0.535222,Shing,0.04692,Shorputi,0.044717,True,True,True
+KU-BD-Fish (Khulna),Ilish,Ilish,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Ilish\Ilish 13.png,Ilish,0.359154,Shing,0.066227,Shorputi,0.063431,True,True,True
+KU-BD-Fish (Khulna),Ilish,Ilish,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Ilish\Ilish 14.png,Ilish,0.497693,Silver Carp,0.049811,Black Roi,0.046909,True,True,True
+KU-BD-Fish (Khulna),Ilish,Ilish,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Ilish\Ilish 15.png,Ilish,0.354572,Shing,0.060419,Shorputi,0.060236,True,True,True
+KU-BD-Fish (Khulna),Ilish,Ilish,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Ilish\Ilish 16.png,Ilish,0.433581,Shing,0.071245,Shorputi,0.06035,True,True,True
+KU-BD-Fish (Khulna),Ilish,Ilish,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Ilish\Ilish 17.png,Ilish,0.457812,Shing,0.061598,Chapila,0.054662,True,True,True
+KU-BD-Fish (Khulna),Ilish,Ilish,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Ilish\Ilish 18.png,Ilish,0.512208,Shorputi,0.057457,Shing,0.055819,True,True,True
+KU-BD-Fish (Khulna),Ilish,Ilish,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Ilish\Ilish 19.png,Ilish,0.490707,Shing,0.060559,Shorputi,0.05721,True,True,True
+KU-BD-Fish (Khulna),Ilish,Ilish,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Ilish\Ilish 2.png,Ilish,0.72243,Shorputi,0.030788,Shing,0.029005,True,True,False
+KU-BD-Fish (Khulna),Ilish,Ilish,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Ilish\Ilish 20.png,Ilish,0.519541,Shing,0.064154,Shorputi,0.05134,True,True,True
+KU-BD-Fish (Khulna),Ilish,Ilish,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Ilish\Ilish 21.png,Ilish,0.545076,Shing,0.057243,Shorputi,0.049606,True,True,True
+KU-BD-Fish (Khulna),Ilish,Ilish,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Ilish\Ilish 22.png,Ilish,0.644966,Shing,0.04803,Shorputi,0.040128,True,True,True
+KU-BD-Fish (Khulna),Ilish,Ilish,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Ilish\Ilish 23.png,Ilish,0.382967,Mirror Carp,0.084279,Shing,0.073287,True,True,True
+KU-BD-Fish (Khulna),Ilish,Ilish,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Ilish\Ilish 24.png,Ilish,0.461858,Shing,0.071207,Black Roi,0.05742,True,True,True
+KU-BD-Fish (Khulna),Ilish,Ilish,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Ilish\Ilish 25.png,Ilish,0.535261,Shing,0.053959,Shorputi,0.046472,True,True,True
+KU-BD-Fish (Khulna),Ilish,Ilish,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Ilish\Ilish 26.png,Ilish,0.756508,Shorputi,0.029402,Shing,0.029219,True,True,False
+KU-BD-Fish (Khulna),Ilish,Ilish,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Ilish\Ilish 3.png,Ilish,0.758277,Shorputi,0.02732,Shing,0.026245,True,True,False
+KU-BD-Fish (Khulna),Ilish,Ilish,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Ilish\Ilish 4.png,Ilish,0.673499,Mrigel,0.043097,Shing,0.032818,True,True,True
+KU-BD-Fish (Khulna),Ilish,Ilish,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Ilish\Ilish 5.png,Ilish,0.644368,Shorputi,0.033526,Shing,0.031977,True,True,True
+KU-BD-Fish (Khulna),Ilish,Ilish,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Ilish\Ilish 6.png,Ilish,0.816863,Shorputi,0.021776,Shing,0.018057,True,True,False
+KU-BD-Fish (Khulna),Ilish,Ilish,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Ilish\Ilish 7.png,Ilish,0.778971,Shorputi,0.026246,Shing,0.023776,True,True,False
+KU-BD-Fish (Khulna),Ilish,Ilish,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Ilish\Ilish 8.png,Ilish,0.644138,Shorputi,0.038808,Mrigel,0.036898,True,True,True
+KU-BD-Fish (Khulna),Ilish,Ilish,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Ilish\Ilish 9.png,Ilish,0.658519,Shorputi,0.038001,Mrigel,0.03485,True,True,True
+KU-BD-Fish (Khulna),Ilish,Ilish,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Ilish\Ilish_1.jpeg,Ilish,0.548555,Grass Carp,0.073974,Shing,0.053358,True,True,True
+KU-BD-Fish (Khulna),Ilish,Ilish,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Ilish\Ilish_10.jpeg,Ilish,0.522614,Grass Carp,0.100473,Mrigel,0.061835,True,True,True
+KU-BD-Fish (Khulna),Ilish,Ilish,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Ilish\Ilish_11.jpeg,Ilish,0.560426,Mrigel,0.052371,Black Roi,0.051601,True,True,True
+KU-BD-Fish (Khulna),Ilish,Ilish,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Ilish\Ilish_12.jpeg,Ilish,0.441303,Shing,0.088999,Black Roi,0.065497,True,True,True
+KU-BD-Fish (Khulna),Ilish,Ilish,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Ilish\Ilish_13.jpeg,Ilish,0.4796,Shing,0.076162,Shorputi,0.050352,True,True,True
+KU-BD-Fish (Khulna),Ilish,Ilish,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Ilish\Ilish_14.jpeg,Ilish,0.296066,Mrigel,0.126464,Shing,0.092974,True,True,True
+KU-BD-Fish (Khulna),Ilish,Ilish,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Ilish\Ilish_15.jpeg,Mrigel,0.350241,Ilish,0.17863,Shing,0.065364,False,True,True
+KU-BD-Fish (Khulna),Ilish,Ilish,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Ilish\Ilish_16.jpeg,Ilish,0.302184,Mrigel,0.166461,Shing,0.086209,True,True,True
+KU-BD-Fish (Khulna),Ilish,Ilish,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Ilish\Ilish_17.jpeg,Ilish,0.267418,Mrigel,0.157442,Shing,0.069292,True,True,True
+KU-BD-Fish (Khulna),Ilish,Ilish,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Ilish\Ilish_18.jpeg,Ilish,0.533123,Shing,0.053239,Shorputi,0.047383,True,True,True
+KU-BD-Fish (Khulna),Ilish,Ilish,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Ilish\Ilish_19.jpeg,Ilish,0.271507,Mrigel,0.192373,Shorputi,0.062149,True,True,True
+KU-BD-Fish (Khulna),Ilish,Ilish,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Ilish\Ilish_2.jpeg,Ilish,0.651706,Grass Carp,0.081505,Black Roi,0.038235,True,True,True
+KU-BD-Fish (Khulna),Ilish,Ilish,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Ilish\Ilish_20.jpeg,Ilish,0.440172,Shing,0.060286,Silver Carp,0.056145,True,True,True
+KU-BD-Fish (Khulna),Ilish,Ilish,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Ilish\Ilish_21.jpeg,Ilish,0.362321,Shing,0.097662,Mrigel,0.091222,True,True,True
+KU-BD-Fish (Khulna),Ilish,Ilish,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Ilish\Ilish_22.jpeg,Ilish,0.22243,Grass Carp,0.096849,Mrigel,0.093683,True,True,True
+KU-BD-Fish (Khulna),Ilish,Ilish,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Ilish\Ilish_23.jpeg,Ilish,0.465015,Pangas,0.063687,Shing,0.059677,True,True,True
+KU-BD-Fish (Khulna),Ilish,Ilish,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Ilish\Ilish_24.jpeg,Ilish,0.54106,Shing,0.048145,Shorputi,0.043109,True,True,True
+KU-BD-Fish (Khulna),Ilish,Ilish,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Ilish\Ilish_25.jpeg,Ilish,0.200388,Black Roi,0.117326,Grass Carp,0.108466,True,True,True
+KU-BD-Fish (Khulna),Ilish,Ilish,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Ilish\Ilish_26.jpeg,Ilish,0.33827,Silver Carp,0.084625,Mrigel,0.062245,True,True,True
+KU-BD-Fish (Khulna),Ilish,Ilish,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Ilish\Ilish_3.jpeg,Ilish,0.566872,Grass Carp,0.063949,Black Roi,0.057686,True,True,True
+KU-BD-Fish (Khulna),Ilish,Ilish,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Ilish\Ilish_4.jpeg,Ilish,0.766114,Grass Carp,0.046052,Shorputi,0.025331,True,True,False
+KU-BD-Fish (Khulna),Ilish,Ilish,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Ilish\Ilish_5.jpeg,Ilish,0.394839,Grass Carp,0.166478,Mrigel,0.087402,True,True,True
+KU-BD-Fish (Khulna),Ilish,Ilish,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Ilish\Ilish_6.jpeg,Ilish,0.533874,Mrigel,0.094958,Grass Carp,0.054173,True,True,True
+KU-BD-Fish (Khulna),Ilish,Ilish,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Ilish\Ilish_7.jpeg,Ilish,0.50921,Grass Carp,0.141057,Mrigel,0.044556,True,True,True
+KU-BD-Fish (Khulna),Ilish,Ilish,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Ilish\Ilish_8.jpeg,Ilish,0.702656,Grass Carp,0.058755,Shing,0.031757,True,True,False
+KU-BD-Fish (Khulna),Ilish,Ilish,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Ilish\Ilish_9.jpeg,Ilish,0.606219,Mrigel,0.056836,Grass Carp,0.051776,True,True,True
+KU-BD-Fish (Khulna),Katla,Katla,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Katla\Katla_1.jpeg,Katla,0.743108,Shorputi,0.030631,Rui,0.030024,True,True,False
+KU-BD-Fish (Khulna),Katla,Katla,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Katla\Katla_10.jpeg,Katla,0.797521,Shorputi,0.025821,Shing,0.021916,True,True,False
+KU-BD-Fish (Khulna),Katla,Katla,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Katla\Katla_11.jpeg,Katla,0.642892,Black Roi,0.076576,Shorputi,0.038559,True,True,True
+KU-BD-Fish (Khulna),Katla,Katla,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Katla\Katla_12.jpeg,Katla,0.768038,Black Roi,0.02975,Shorputi,0.027776,True,True,False
+KU-BD-Fish (Khulna),Katla,Katla,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Katla\Katla_13.jpeg,Katla,0.788655,Shorputi,0.024201,Shing,0.023153,True,True,False
+KU-BD-Fish (Khulna),Katla,Katla,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Katla\Katla_14.jpeg,Katla,0.401609,Rui,0.297317,Shorputi,0.046581,True,True,True
+KU-BD-Fish (Khulna),Katla,Katla,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Katla\Katla_15.jpeg,Katla,0.626504,Rui,0.081331,Shorputi,0.038638,True,True,True
+KU-BD-Fish (Khulna),Katla,Katla,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Katla\Katla_16.jpeg,Katla,0.746086,Rui,0.036174,Shorputi,0.030226,True,True,False
+KU-BD-Fish (Khulna),Katla,Katla,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Katla\Katla_17.jpeg,Katla,0.797153,Shorputi,0.024972,Grass Carp,0.021986,True,True,False
+KU-BD-Fish (Khulna),Katla,Katla,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Katla\Katla_18.jpeg,Katla,0.769269,Shorputi,0.027454,Shing,0.024799,True,True,False
+KU-BD-Fish (Khulna),Katla,Katla,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Katla\Katla_19.jpeg,Katla,0.616228,Rui,0.089833,Shorputi,0.038207,True,True,True
+KU-BD-Fish (Khulna),Katla,Katla,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Katla\Katla_2.jpeg,Katla,0.435316,Rui,0.181471,Shorputi,0.0486,True,True,True
+KU-BD-Fish (Khulna),Katla,Katla,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Katla\Katla_20.jpeg,Katla,0.748406,Shorputi,0.029862,Shing,0.027487,True,True,False
+KU-BD-Fish (Khulna),Katla,Katla,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Katla\Katla_21.jpeg,Katla,0.807622,Shorputi,0.023952,Shing,0.020595,True,True,False
+KU-BD-Fish (Khulna),Katla,Katla,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Katla\Katla_22.jpeg,Katla,0.724372,Rui,0.030617,Shorputi,0.029746,True,True,False
+KU-BD-Fish (Khulna),Katla,Katla,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Katla\Katla_23.jpeg,Katla,0.701319,Rui,0.055811,Shorputi,0.034717,True,True,False
+KU-BD-Fish (Khulna),Katla,Katla,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Katla\Katla_24.jpeg,Katla,0.778409,Shorputi,0.027403,Shing,0.024903,True,True,False
+KU-BD-Fish (Khulna),Katla,Katla,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Katla\Katla_25.jpeg,Katla,0.483027,Rui,0.197774,Shorputi,0.043102,True,True,True
+KU-BD-Fish (Khulna),Katla,Katla,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Katla\Katla_26.jpeg,Katla,0.770505,Shorputi,0.028591,Black Roi,0.026409,True,True,False
+KU-BD-Fish (Khulna),Katla,Katla,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Katla\Katla_27.jpeg,Katla,0.628625,Rui,0.077214,Shorputi,0.036406,True,True,True
+KU-BD-Fish (Khulna),Katla,Katla,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Katla\Katla_28.jpeg,Katla,0.798824,Shorputi,0.025088,Shing,0.021973,True,True,False
+KU-BD-Fish (Khulna),Katla,Katla,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Katla\Katla_29.jpeg,Katla,0.570748,Black Roi,0.138646,Shorputi,0.046889,True,True,True
+KU-BD-Fish (Khulna),Katla,Katla,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Katla\Katla_3.jpeg,Katla,0.806753,Shorputi,0.024739,Shing,0.02444,True,True,False
+KU-BD-Fish (Khulna),Katla,Katla,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Katla\Katla_30.jpeg,Katla,0.814428,Shorputi,0.027309,Shing,0.021376,True,True,False
+KU-BD-Fish (Khulna),Katla,Katla,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Katla\Katla_31.jpeg,Katla,0.398322,Black Roi,0.218537,Grass Carp,0.073138,True,True,True
+KU-BD-Fish (Khulna),Katla,Katla,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Katla\Katla_32.jpeg,Katla,0.440917,Black Roi,0.163654,Shorputi,0.055862,True,True,True
+KU-BD-Fish (Khulna),Katla,Katla,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Katla\Katla_33.jpeg,Black Roi,0.822434,Katla,0.041908,Shorputi,0.02612,False,True,False
+KU-BD-Fish (Khulna),Katla,Katla,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Katla\Katla_34.jpeg,Katla,0.815476,Shorputi,0.023558,Black Roi,0.022184,True,True,False
+KU-BD-Fish (Khulna),Katla,Katla,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Katla\Katla_35.jpeg,Katla,0.801865,Shorputi,0.023655,Shing,0.022942,True,True,False
+KU-BD-Fish (Khulna),Katla,Katla,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Katla\Katla_36.jpeg,Black Roi,0.580595,Katla,0.20727,Shorputi,0.04351,False,True,True
+KU-BD-Fish (Khulna),Katla,Katla,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Katla\Katla_37.jpeg,Katla,0.83178,Shing,0.024059,Shorputi,0.023792,True,True,False
+KU-BD-Fish (Khulna),Katla,Katla,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Katla\Katla_38.jpeg,Katla,0.866219,Shing,0.019628,Shorputi,0.019316,True,True,False
+KU-BD-Fish (Khulna),Katla,Katla,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Katla\Katla_39.jpeg,Katla,0.833898,Shing,0.022991,Shorputi,0.021354,True,True,False
+KU-BD-Fish (Khulna),Katla,Katla,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Katla\Katla_4.jpeg,Katla,0.49725,Rui,0.144195,Grass Carp,0.058276,True,True,True
+KU-BD-Fish (Khulna),Katla,Katla,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Katla\Katla_40.jpeg,Katla,0.670248,Mrigel,0.054987,Shing,0.040845,True,True,True
+KU-BD-Fish (Khulna),Katla,Katla,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Katla\Katla_41.jpeg,Katla,0.841348,Shing,0.02299,Shorputi,0.021971,True,True,False
+KU-BD-Fish (Khulna),Katla,Katla,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Katla\Katla_42.jpeg,Katla,0.796384,Grass Carp,0.026086,Shorputi,0.024397,True,True,False
+KU-BD-Fish (Khulna),Katla,Katla,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Katla\Katla_44.jpeg,Katla,0.854151,Shing,0.022957,Shorputi,0.022452,True,True,False
+KU-BD-Fish (Khulna),Katla,Katla,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Katla\Katla_45.jpeg,Katla,0.839572,Shing,0.023963,Shorputi,0.021848,True,True,False
+KU-BD-Fish (Khulna),Katla,Katla,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Katla\Katla_46.jpeg,Katla,0.830886,Shing,0.023447,Shorputi,0.022621,True,True,False
+KU-BD-Fish (Khulna),Katla,Katla,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Katla\Katla_47.jpeg,Katla,0.773882,Shing,0.039508,Mrigel,0.033487,True,True,False
+KU-BD-Fish (Khulna),Katla,Katla,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Katla\Katla_48.jpeg,Katla,0.829707,Shing,0.027039,Shorputi,0.022175,True,True,False
+KU-BD-Fish (Khulna),Katla,Katla,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Katla\Katla_49.jpeg,Katla,0.802688,Shing,0.028522,Shorputi,0.023925,True,True,False
+KU-BD-Fish (Khulna),Katla,Katla,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Katla\Katla_5.jpeg,Rui,0.251127,Katla,0.212098,Black Roi,0.204063,False,True,True
+KU-BD-Fish (Khulna),Katla,Katla,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Katla\Katla_50.jpeg,Katla,0.805284,Shing,0.02924,Shorputi,0.023515,True,True,False
+KU-BD-Fish (Khulna),Katla,Katla,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Katla\Katla_51.jpeg,Katla,0.817887,Shing,0.024395,Shorputi,0.023513,True,True,False
+KU-BD-Fish (Khulna),Katla,Katla,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Katla\Katla_6.jpeg,Katla,0.808741,Shorputi,0.026136,Black Roi,0.023339,True,True,False
+KU-BD-Fish (Khulna),Katla,Katla,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Katla\Katla_7.jpeg,Katla,0.5359,Black Roi,0.102749,Shorputi,0.048813,True,True,True
+KU-BD-Fish (Khulna),Katla,Katla,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Katla\Katla_8.jpeg,Katla,0.395512,Rui,0.291451,Shorputi,0.041036,True,True,True
+KU-BD-Fish (Khulna),Katla,Katla,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Katla\Katla_9.jpeg,Katla,0.68475,Black Roi,0.054836,Shorputi,0.039048,True,True,True
+KU-BD-Fish (Khulna),Koi,Koi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Koi\Koi 1.png,Black Roi,0.101123,Koi,0.097519,Nile Telapiya,0.081438,False,True,True
+KU-BD-Fish (Khulna),Koi,Koi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Koi\Koi 11.png,Black Roi,0.131955,Nile Telapiya,0.114,Grass Carp,0.108916,False,False,True
+KU-BD-Fish (Khulna),Koi,Koi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Koi\Koi 12.png,Nile Telapiya,0.33636,Black Roi,0.098168,Grass Carp,0.085989,False,False,True
+KU-BD-Fish (Khulna),Koi,Koi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Koi\Koi 13.png,Ilish,0.100475,Nile Telapiya,0.077864,Shorputi,0.074511,False,False,True
+KU-BD-Fish (Khulna),Koi,Koi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Koi\Koi 14.png,Koi,0.189879,Black Roi,0.104662,Shing,0.092606,True,True,True
+KU-BD-Fish (Khulna),Koi,Koi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Koi\Koi 15.png,Koi,0.415837,Nile Telapiya,0.149051,Shing,0.067339,True,True,True
+KU-BD-Fish (Khulna),Koi,Koi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Koi\Koi 16.png,Koi,0.167143,Black Roi,0.132306,Shing,0.100938,True,True,True
+KU-BD-Fish (Khulna),Koi,Koi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Koi\Koi 17.png,Koi,0.181758,Black Roi,0.11573,Shing,0.099319,True,True,True
+KU-BD-Fish (Khulna),Koi,Koi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Koi\Koi 19.png,Black Roi,0.096883,Shing,0.093669,Nile Telapiya,0.091422,False,False,True
+KU-BD-Fish (Khulna),Koi,Koi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Koi\Koi 2.png,Koi,0.303189,Nile Telapiya,0.116794,Shing,0.077602,True,True,True
+KU-BD-Fish (Khulna),Koi,Koi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Koi\Koi 20.png,Koi,0.201733,Nile Telapiya,0.173498,Shing,0.084189,True,True,True
+KU-BD-Fish (Khulna),Koi,Koi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Koi\Koi 3.png,Nile Telapiya,0.308077,Koi,0.213052,Shing,0.061334,False,True,True
+KU-BD-Fish (Khulna),Koi,Koi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Koi\Koi 4.png,Koi,0.415772,Nile Telapiya,0.127718,Shorputi,0.053942,True,True,True
+KU-BD-Fish (Khulna),Koi,Koi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Koi\Koi 7.png,Nile Telapiya,0.340788,Koi,0.177149,Shing,0.052697,False,True,True
+KU-BD-Fish (Khulna),Koi,Koi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Koi\Koi_10.jpeg,Koi,0.340862,Nile Telapiya,0.280038,Shorputi,0.047853,True,True,True
+KU-BD-Fish (Khulna),Koi,Koi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Koi\Koi_11.jpeg,Nile Telapiya,0.506029,Shing,0.082512,Black Roi,0.061925,False,False,True
+KU-BD-Fish (Khulna),Koi,Koi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Koi\Koi_13.jpeg,Koi,0.408859,Black Roi,0.258377,Shorputi,0.042348,True,True,True
+KU-BD-Fish (Khulna),Koi,Koi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Koi\Koi_16.jpeg,Koi,0.443947,Nile Telapiya,0.203873,Shing,0.050738,True,True,True
+KU-BD-Fish (Khulna),Koi,Koi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Koi\Koi_18.jpeg,Koi,0.630652,Shing,0.057746,Nile Telapiya,0.03709,True,True,True
+KU-BD-Fish (Khulna),Koi,Koi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Koi\Koi_19.jpeg,Koi,0.636195,Shing,0.051462,Nile Telapiya,0.0437,True,True,True
+KU-BD-Fish (Khulna),Koi,Koi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Koi\Koi_2.jpeg,Black Roi,0.316712,Koi,0.186413,Shing,0.092247,False,True,True
+KU-BD-Fish (Khulna),Koi,Koi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Koi\Koi_21.jpeg,Nile Telapiya,0.500091,Grass Carp,0.112839,Black Roi,0.068974,False,False,True
+KU-BD-Fish (Khulna),Koi,Koi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Koi\Koi_23.jpeg,Nile Telapiya,0.624422,Koi,0.075195,Common Carp,0.052956,False,True,True
+KU-BD-Fish (Khulna),Koi,Koi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Koi\Koi_24.jpeg,Koi,0.749292,Nile Telapiya,0.048296,Shorputi,0.029839,True,True,False
+KU-BD-Fish (Khulna),Koi,Koi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Koi\Koi_25.jpeg,Koi,0.683564,Nile Telapiya,0.077914,Shorputi,0.034019,True,True,True
+KU-BD-Fish (Khulna),Koi,Koi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Koi\Koi_26.jpeg,Koi,0.575451,Black Roi,0.087075,Nile Telapiya,0.084329,True,True,True
+KU-BD-Fish (Khulna),Koi,Koi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Koi\Koi_27.jpeg,Koi,0.688447,Black Roi,0.078934,Nile Telapiya,0.031362,True,True,True
+KU-BD-Fish (Khulna),Koi,Koi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Koi\Koi_3.jpeg,Shing,0.221247,Tengra,0.181114,Black Roi,0.174241,False,False,True
+KU-BD-Fish (Khulna),Koi,Koi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Koi\Koi_30.jpeg,Nile Telapiya,0.513746,Koi,0.146418,Black Roi,0.074617,False,True,True
+KU-BD-Fish (Khulna),Koi,Koi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Koi\Koi_31.jpeg,Koi,0.553535,Nile Telapiya,0.142488,Shorputi,0.049131,True,True,True
+KU-BD-Fish (Khulna),Koi,Koi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Koi\Koi_32.jpeg,Koi,0.317702,Black Roi,0.226717,Nile Telapiya,0.155615,True,True,True
+KU-BD-Fish (Khulna),Koi,Koi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Koi\Koi_34.jpeg,Nile Telapiya,0.535453,Koi,0.089437,Grass Carp,0.058807,False,True,True
+KU-BD-Fish (Khulna),Koi,Koi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Koi\Koi_35.jpeg,Nile Telapiya,0.292746,Koi,0.137829,Black Roi,0.130445,False,True,True
+KU-BD-Fish (Khulna),Koi,Koi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Koi\Koi_36.jpeg,Nile Telapiya,0.3821,Koi,0.348592,Shorputi,0.043055,False,True,True
+KU-BD-Fish (Khulna),Koi,Koi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Koi\Koi_38.jpeg,Nile Telapiya,0.35869,Grass Carp,0.157616,Koi,0.079737,False,True,True
+KU-BD-Fish (Khulna),Koi,Koi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Koi\Koi_4.jpeg,Koi,0.538835,Nile Telapiya,0.099412,Black Roi,0.076774,True,True,True
+KU-BD-Fish (Khulna),Koi,Koi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Koi\Koi_5.jpeg,Koi,0.410722,Black Roi,0.120034,Mrigel,0.059332,True,True,True
+KU-BD-Fish (Khulna),Koi,Koi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Koi\Koi_6.jpeg,Koi,0.754969,Black Roi,0.042531,Nile Telapiya,0.032443,True,True,False
+KU-BD-Fish (Khulna),Koi,Koi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Koi\Koi_7.jpeg,Koi,0.51342,Black Roi,0.167503,Shorputi,0.042693,True,True,True
+KU-BD-Fish (Khulna),Koi,Koi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Koi\Koi_8.jpeg,Black Roi,0.447127,Koi,0.119686,Mrigel,0.101531,False,True,True
+KU-BD-Fish (Khulna),Koi,Koi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Koi\Koi_9.jpeg,Koi,0.416915,Black Roi,0.17062,Nile Telapiya,0.15615,True,True,True
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_1.jpeg,Grass Carp,0.679296,Mrigel,0.197909,Shing,0.022424,False,True,True
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_1.png,Grass Carp,0.37532,Mrigel,0.258097,Shorputi,0.041811,False,True,True
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_10.jpeg,Mrigel,0.856645,Shing,0.020738,Shorputi,0.020305,True,True,False
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_10.png,Mrigel,0.784092,Shing,0.02625,Shorputi,0.023638,True,True,False
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_11.jpeg,Mrigel,0.866167,Shing,0.019247,Shorputi,0.018711,True,True,False
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_11.png,Mrigel,0.802948,Shorputi,0.024716,Shing,0.023839,True,True,False
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_12.jpeg,Mrigel,0.881732,Shing,0.017899,Shorputi,0.017706,True,True,False
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_12.png,Mrigel,0.760298,Shorputi,0.026729,Shing,0.024207,True,True,False
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_13.jpeg,Mrigel,0.834585,Shorputi,0.022731,Shing,0.021293,True,True,False
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_13.png,Mrigel,0.725247,Common Carp,0.034046,Shorputi,0.028566,True,True,False
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_14.jpeg,Mrigel,0.810029,Shing,0.023418,Shorputi,0.023079,True,True,False
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_14.png,Mrigel,0.761133,Shorputi,0.027163,Shing,0.02568,True,True,False
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_15.jpeg,Mrigel,0.842384,Shorputi,0.022633,Grass Carp,0.020931,True,True,False
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_15.png,Mrigel,0.802194,Shorputi,0.024345,Shing,0.022183,True,True,False
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_16.jpeg,Mrigel,0.805453,Grass Carp,0.029711,Shorputi,0.025475,True,True,False
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_16.png,Mrigel,0.725826,Grass Carp,0.029738,Shorputi,0.028959,True,True,False
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_17.jpeg,Mrigel,0.44639,Grass Carp,0.352072,Shorputi,0.032172,True,True,True
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_17.png,Mrigel,0.579537,Grass Carp,0.161916,Shorputi,0.034361,True,True,True
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_18.jpeg,Grass Carp,0.831302,Mrigel,0.070896,Shorputi,0.015814,False,True,False
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_18.png,Grass Carp,0.56015,Mrigel,0.079674,Shorputi,0.046746,False,True,True
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_19.jpeg,Grass Carp,0.720732,Mrigel,0.145453,Shorputi,0.023903,False,True,False
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_19.png,Grass Carp,0.40693,Mrigel,0.229752,Shorputi,0.046494,False,True,True
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_2.jpeg,Grass Carp,0.919091,Mrigel,0.019666,Shing,0.010595,False,True,False
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_2.png,Mrigel,0.2487,Rui,0.21171,Grass Carp,0.075735,True,True,True
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_20.jpeg,Grass Carp,0.791806,Shorputi,0.024394,Mrigel,0.018294,False,True,False
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_21.png,Common Carp,0.152909,Grass Carp,0.134926,Mrigel,0.089308,False,True,True
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_22.jpeg,Grass Carp,0.522206,Mrigel,0.277929,Rui,0.025989,False,True,True
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_22.png,Rui,0.294745,Mrigel,0.149008,Grass Carp,0.136055,False,True,True
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_23.jpeg,Grass Carp,0.868223,Mrigel,0.048179,Shorputi,0.013069,False,True,False
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_23.png,Grass Carp,0.322906,Mrigel,0.16501,Ilish,0.083811,False,True,True
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_24.jpeg,Grass Carp,0.742948,Shorputi,0.029694,Mrigel,0.026858,False,True,False
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_24.png,Grass Carp,0.398765,Shorputi,0.073527,Common Carp,0.064367,False,False,True
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_25.jpeg,Mrigel,0.680308,Grass Carp,0.086399,Shorputi,0.029745,True,True,True
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_25.png,Mrigel,0.44453,Rui,0.156315,Shorputi,0.043323,True,True,True
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_26.jpeg,Mrigel,0.265552,Rui,0.166645,Grass Carp,0.093717,True,True,True
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_26.png,Mrigel,0.341662,Grass Carp,0.094899,Shorputi,0.072148,True,True,True
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_27.jpeg,Mrigel,0.686523,Rui,0.086331,Shorputi,0.028224,True,True,True
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_27.png,Rui,0.374136,Mrigel,0.179882,Shorputi,0.047832,False,True,True
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_28.jpeg,Rui,0.404744,Mrigel,0.166515,Grass Carp,0.082749,False,True,True
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_28.png,Mrigel,0.385901,Rui,0.182983,Shorputi,0.054075,True,True,True
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_30.jpeg,Mrigel,0.790516,Grass Carp,0.036178,Shorputi,0.026602,True,True,False
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_32.png,Mrigel,0.293762,Rui,0.159243,Grass Carp,0.157511,True,True,True
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_33.png,Rui,0.427942,Mrigel,0.122808,Grass Carp,0.088622,False,True,True
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_34.jpeg,Mrigel,0.801901,Grass Carp,0.039024,Shorputi,0.021969,True,True,False
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_34.png,Mrigel,0.683847,Grass Carp,0.034926,Shing,0.033378,True,True,True
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_35.jpeg,Mrigel,0.831254,Grass Carp,0.037354,Shing,0.019741,True,True,False
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_35.png,Mrigel,0.41045,Grass Carp,0.074402,Shorputi,0.056534,True,True,True
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_36.jpeg,Mrigel,0.788328,Grass Carp,0.035127,Shorputi,0.024914,True,True,False
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_36.png,Mrigel,0.633287,Rui,0.059968,Shing,0.033447,True,True,True
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_37.jpeg,Mrigel,0.7284,Grass Carp,0.087276,Shorputi,0.02647,True,True,False
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_37.png,Mrigel,0.636293,Shorputi,0.040173,Shing,0.033743,True,True,True
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_38.jpeg,Mrigel,0.346402,Grass Carp,0.322675,Rui,0.111218,True,True,True
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_38.png,Mrigel,0.436806,Rui,0.164169,Grass Carp,0.065344,True,True,True
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_39.jpeg,Mrigel,0.78102,Grass Carp,0.066295,Shorputi,0.023726,True,True,False
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_39.png,Mrigel,0.650317,Rui,0.053098,Shorputi,0.035858,True,True,True
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_4.jpeg,Mrigel,0.574308,Grass Carp,0.247778,Shing,0.032386,True,True,True
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_4.png,Grass Carp,0.442703,Mrigel,0.139507,Rui,0.095233,False,True,True
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_40.jpeg,Mrigel,0.481012,Grass Carp,0.246351,Rui,0.065583,True,True,True
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_40.png,Rui,0.408501,Mrigel,0.120429,Grass Carp,0.088992,False,True,True
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_41.jpeg,Mrigel,0.789325,Grass Carp,0.049188,Shorputi,0.019932,True,True,False
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_41.png,Mrigel,0.480644,Ilish,0.067776,Grass Carp,0.05537,True,True,True
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_42.jpeg,Mrigel,0.863173,Grass Carp,0.019048,Shing,0.018287,True,True,False
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_42.png,Rui,0.365705,Mrigel,0.249304,Shing,0.044827,False,True,True
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_5.jpeg,Mrigel,0.835662,Grass Carp,0.025649,Shorputi,0.022336,True,True,False
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_5.png,Mrigel,0.637373,Shorputi,0.037079,Shing,0.035822,True,True,True
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_6.jpeg,Mrigel,0.868036,Grass Carp,0.024621,Shorputi,0.021269,True,True,False
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_6.png,Grass Carp,0.802388,Mrigel,0.028634,Shorputi,0.019134,False,True,False
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_7.jpeg,Grass Carp,0.921763,Mrigel,0.014597,Shing,0.009351,False,True,False
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_7.png,Mrigel,0.361775,Grass Carp,0.265097,Shorputi,0.053695,True,True,True
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_8.jpeg,Grass Carp,0.918061,Mrigel,0.018935,Shorputi,0.011353,False,True,False
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_8.png,Grass Carp,0.679378,Mrigel,0.058379,Shing,0.031218,False,True,True
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_9.jpeg,Grass Carp,0.893369,Mrigel,0.036493,Shorputi,0.010979,False,True,False
+KU-BD-Fish (Khulna),Mrigel,Mrigel,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Mrigel\Mrigel_9.png,Grass Carp,0.421217,Mrigel,0.256695,Shorputi,0.034551,False,True,True
+KU-BD-Fish (Khulna),Pabda,Pabda,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pabda\Pabda_1.jpeg,Shing,0.255111,Silver Carp,0.150772,Pabda,0.129822,False,True,True
+KU-BD-Fish (Khulna),Pabda,Pabda,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pabda\Pabda_10.jpeg,Pabda,0.537427,Shing,0.064882,Shorputi,0.049379,True,True,True
+KU-BD-Fish (Khulna),Pabda,Pabda,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pabda\Pabda_11.jpeg,Pabda,0.358286,Shing,0.103991,Grass Carp,0.094804,True,True,True
+KU-BD-Fish (Khulna),Pabda,Pabda,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pabda\Pabda_12.jpeg,Mrigel,0.308893,Shing,0.163066,Pabda,0.112325,False,True,True
+KU-BD-Fish (Khulna),Pabda,Pabda,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pabda\Pabda_13.jpeg,Pabda,0.534923,Shing,0.085402,Shorputi,0.047582,True,True,True
+KU-BD-Fish (Khulna),Pabda,Pabda,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pabda\Pabda_14.jpeg,Pabda,0.612456,Shing,0.090148,Shorputi,0.041334,True,True,True
+KU-BD-Fish (Khulna),Pabda,Pabda,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pabda\Pabda_15.jpeg,Pabda,0.539952,Shing,0.070521,Shorputi,0.048968,True,True,True
+KU-BD-Fish (Khulna),Pabda,Pabda,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pabda\Pabda_16.jpeg,Shing,0.378006,Pabda,0.211463,Shorputi,0.055156,False,True,True
+KU-BD-Fish (Khulna),Pabda,Pabda,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pabda\Pabda_17.jpeg,Shing,0.205414,Pabda,0.174719,Grass Carp,0.11143,False,True,True
+KU-BD-Fish (Khulna),Pabda,Pabda,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pabda\Pabda_18.jpeg,Shing,0.503706,Grass Carp,0.11032,Pabda,0.071775,False,True,True
+KU-BD-Fish (Khulna),Pabda,Pabda,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pabda\Pabda_19.jpeg,Pabda,0.287245,Shing,0.161374,Grass Carp,0.091476,True,True,True
+KU-BD-Fish (Khulna),Pabda,Pabda,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pabda\Pabda_2.jpeg,Pabda,0.336974,Shing,0.167349,Shorputi,0.066479,True,True,True
+KU-BD-Fish (Khulna),Pabda,Pabda,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pabda\Pabda_20.jpeg,Mrigel,0.221922,Shing,0.193394,Pabda,0.134143,False,True,True
+KU-BD-Fish (Khulna),Pabda,Pabda,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pabda\Pabda_21.jpeg,Shing,0.397655,Pabda,0.092642,Shorputi,0.062749,False,True,True
+KU-BD-Fish (Khulna),Pabda,Pabda,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pabda\Pabda_22.jpeg,Pabda,0.377208,Shing,0.228054,Boal,0.064033,True,True,True
+KU-BD-Fish (Khulna),Pabda,Pabda,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pabda\Pabda_23.jpeg,Shing,0.311777,Pabda,0.181073,Grass Carp,0.080865,False,True,True
+KU-BD-Fish (Khulna),Pabda,Pabda,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pabda\Pabda_24.jpeg,Shing,0.186462,Pabda,0.161395,Grass Carp,0.093881,False,True,True
+KU-BD-Fish (Khulna),Pabda,Pabda,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pabda\Pabda_25.jpeg,Shing,0.321348,Pabda,0.154132,Grass Carp,0.066237,False,True,True
+KU-BD-Fish (Khulna),Pabda,Pabda,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pabda\Pabda_26.jpeg,Pabda,0.458236,Shing,0.140319,Pangas,0.059889,True,True,True
+KU-BD-Fish (Khulna),Pabda,Pabda,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pabda\Pabda_27.jpeg,Mrigel,0.289359,Pabda,0.143887,Shing,0.126277,False,True,True
+KU-BD-Fish (Khulna),Pabda,Pabda,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pabda\Pabda_28.jpeg,Pabda,0.314465,Shing,0.199994,Shorputi,0.067067,True,True,True
+KU-BD-Fish (Khulna),Pabda,Pabda,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pabda\Pabda_29.jpeg,Mrigel,0.220233,Shing,0.167184,Pabda,0.105918,False,True,True
+KU-BD-Fish (Khulna),Pabda,Pabda,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pabda\Pabda_3.jpeg,Pabda,0.364102,Shing,0.149983,Grass Carp,0.084536,True,True,True
+KU-BD-Fish (Khulna),Pabda,Pabda,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pabda\Pabda_30.jpeg,Pabda,0.219775,Shing,0.17054,Shorputi,0.076245,True,True,True
+KU-BD-Fish (Khulna),Pabda,Pabda,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pabda\Pabda_31.jpeg,Pabda,0.174456,Mrigel,0.156516,Shing,0.135285,True,True,True
+KU-BD-Fish (Khulna),Pabda,Pabda,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pabda\Pabda_32.jpeg,Pabda,0.242397,Shing,0.198159,Boal,0.087039,True,True,True
+KU-BD-Fish (Khulna),Pabda,Pabda,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pabda\Pabda_33.jpeg,Shing,0.219763,Pabda,0.186177,Boal,0.140458,False,True,True
+KU-BD-Fish (Khulna),Pabda,Pabda,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pabda\Pabda_34.jpeg,Pabda,0.27596,Shing,0.252739,Shorputi,0.066244,True,True,True
+KU-BD-Fish (Khulna),Pabda,Pabda,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pabda\Pabda_35.jpeg,Pabda,0.230201,Shing,0.160675,Mrigel,0.090566,True,True,True
+KU-BD-Fish (Khulna),Pabda,Pabda,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pabda\Pabda_36.jpeg,Shing,0.382015,Pabda,0.155213,Shorputi,0.066957,False,True,True
+KU-BD-Fish (Khulna),Pabda,Pabda,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pabda\Pabda_37.jpeg,Shing,0.213663,Pabda,0.162177,Mrigel,0.104399,False,True,True
+KU-BD-Fish (Khulna),Pabda,Pabda,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pabda\Pabda_38.jpeg,Pabda,0.452888,Shing,0.128454,Shorputi,0.058653,True,True,True
+KU-BD-Fish (Khulna),Pabda,Pabda,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pabda\Pabda_39.jpeg,Pabda,0.39569,Mrigel,0.166824,Shing,0.065714,True,True,True
+KU-BD-Fish (Khulna),Pabda,Pabda,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pabda\Pabda_4.jpeg,Shing,0.462693,Pabda,0.140543,Grass Carp,0.075864,False,True,True
+KU-BD-Fish (Khulna),Pabda,Pabda,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pabda\Pabda_40.jpeg,Pabda,0.480493,Shing,0.083501,Shorputi,0.054483,True,True,True
+KU-BD-Fish (Khulna),Pabda,Pabda,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pabda\Pabda_41.jpeg,Pabda,0.475632,Mrigel,0.111537,Shing,0.063006,True,True,True
+KU-BD-Fish (Khulna),Pabda,Pabda,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pabda\Pabda_42.jpeg,Pabda,0.424596,Shing,0.109946,Shorputi,0.05831,True,True,True
+KU-BD-Fish (Khulna),Pabda,Pabda,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pabda\Pabda_43.jpeg,Pabda,0.244968,Mrigel,0.24096,Shing,0.114347,True,True,True
+KU-BD-Fish (Khulna),Pabda,Pabda,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pabda\Pabda_44.jpeg,Pabda,0.475656,Shing,0.082885,Mrigel,0.070027,True,True,True
+KU-BD-Fish (Khulna),Pabda,Pabda,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pabda\Pabda_45.jpeg,Pabda,0.291912,Mrigel,0.148501,Shing,0.10785,True,True,True
+KU-BD-Fish (Khulna),Pabda,Pabda,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pabda\Pabda_46.jpeg,Pabda,0.349657,Shing,0.212646,Shorputi,0.058138,True,True,True
+KU-BD-Fish (Khulna),Pabda,Pabda,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pabda\Pabda_47.jpeg,Pabda,0.334201,Mrigel,0.189318,Shing,0.083737,True,True,True
+KU-BD-Fish (Khulna),Pabda,Pabda,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pabda\Pabda_48.jpeg,Pabda,0.512724,Shing,0.076728,Shorputi,0.052822,True,True,True
+KU-BD-Fish (Khulna),Pabda,Pabda,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pabda\Pabda_49.jpeg,Mrigel,0.459761,Pabda,0.102013,Shing,0.069189,False,True,True
+KU-BD-Fish (Khulna),Pabda,Pabda,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pabda\Pabda_5.jpeg,Pabda,0.655514,Shing,0.060117,Shorputi,0.03852,True,True,True
+KU-BD-Fish (Khulna),Pabda,Pabda,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pabda\Pabda_50.jpeg,Pabda,0.554801,Shing,0.106338,Shorputi,0.044569,True,True,True
+KU-BD-Fish (Khulna),Pabda,Pabda,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pabda\Pabda_51.jpeg,Pabda,0.318544,Mrigel,0.289003,Shing,0.090005,True,True,True
+KU-BD-Fish (Khulna),Pabda,Pabda,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pabda\Pabda_52.jpeg,Pabda,0.249105,Shing,0.147271,Shorputi,0.06936,True,True,True
+KU-BD-Fish (Khulna),Pabda,Pabda,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pabda\Pabda_53.jpeg,Mrigel,0.27978,Pabda,0.135528,Shing,0.078766,False,True,True
+KU-BD-Fish (Khulna),Pabda,Pabda,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pabda\Pabda_54.jpeg,Pabda,0.36523,Shing,0.171066,Grass Carp,0.104128,True,True,True
+KU-BD-Fish (Khulna),Pabda,Pabda,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pabda\Pabda_55.jpeg,Pabda,0.506894,Shing,0.07274,Shorputi,0.058802,True,True,True
+KU-BD-Fish (Khulna),Pabda,Pabda,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pabda\Pabda_6.jpeg,Pabda,0.543472,Shing,0.098849,Shorputi,0.050145,True,True,True
+KU-BD-Fish (Khulna),Pabda,Pabda,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pabda\Pabda_7.jpeg,Shing,0.265804,Pabda,0.179575,Shorputi,0.06987,False,True,True
+KU-BD-Fish (Khulna),Pabda,Pabda,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pabda\Pabda_8.jpeg,Pabda,0.554178,Shing,0.113744,Shorputi,0.048587,True,True,True
+KU-BD-Fish (Khulna),Pabda,Pabda,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pabda\Pabda_9.jpeg,Pabda,0.40469,Shing,0.183462,Grass Carp,0.062175,True,True,True
+KU-BD-Fish (Khulna),Pangas,Pangas,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pangas\Pangas_1.jpeg,Pangas,0.777939,Shing,0.029314,Black Roi,0.025691,True,True,False
+KU-BD-Fish (Khulna),Pangas,Pangas,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pangas\Pangas_10.jpeg,Pangas,0.804787,Shorputi,0.024096,Shing,0.018818,True,True,False
+KU-BD-Fish (Khulna),Pangas,Pangas,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pangas\Pangas_11.jpeg,Pangas,0.780778,Shorputi,0.028145,Shing,0.020674,True,True,False
+KU-BD-Fish (Khulna),Pangas,Pangas,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pangas\Pangas_12.jpeg,Pangas,0.858347,Shorputi,0.018685,Shing,0.015123,True,True,False
+KU-BD-Fish (Khulna),Pangas,Pangas,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pangas\Pangas_13.jpeg,Pangas,0.806782,Shorputi,0.024342,Shing,0.021132,True,True,False
+KU-BD-Fish (Khulna),Pangas,Pangas,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pangas\Pangas_14.jpeg,Pangas,0.821198,Shorputi,0.022338,Shing,0.018784,True,True,False
+KU-BD-Fish (Khulna),Pangas,Pangas,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pangas\Pangas_15.jpeg,Pangas,0.844099,Shorputi,0.020872,Shing,0.020143,True,True,False
+KU-BD-Fish (Khulna),Pangas,Pangas,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pangas\Pangas_16.jpeg,Pangas,0.862593,Shing,0.022581,Shorputi,0.018697,True,True,False
+KU-BD-Fish (Khulna),Pangas,Pangas,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pangas\Pangas_17.jpeg,Pangas,0.848097,Shing,0.028968,Shorputi,0.020111,True,True,False
+KU-BD-Fish (Khulna),Pangas,Pangas,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pangas\Pangas_18.jpeg,Pangas,0.803335,Shing,0.032298,Shorputi,0.027327,True,True,False
+KU-BD-Fish (Khulna),Pangas,Pangas,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pangas\Pangas_19.jpeg,Pangas,0.816473,Shing,0.039339,Shorputi,0.025551,True,True,False
+KU-BD-Fish (Khulna),Pangas,Pangas,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pangas\Pangas_2.jpeg,Pangas,0.849463,Shing,0.022012,Shorputi,0.018643,True,True,False
+KU-BD-Fish (Khulna),Pangas,Pangas,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pangas\Pangas_20.jpeg,Pangas,0.812756,Shing,0.033122,Shorputi,0.026375,True,True,False
+KU-BD-Fish (Khulna),Pangas,Pangas,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pangas\Pangas_21.jpeg,Pangas,0.796377,Shing,0.030656,Shorputi,0.029897,True,True,False
+KU-BD-Fish (Khulna),Pangas,Pangas,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pangas\Pangas_22.jpeg,Pangas,0.833117,Shorputi,0.022651,Shing,0.021927,True,True,False
+KU-BD-Fish (Khulna),Pangas,Pangas,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pangas\Pangas_23.jpeg,Pangas,0.812358,Shorputi,0.026717,Shing,0.022728,True,True,False
+KU-BD-Fish (Khulna),Pangas,Pangas,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pangas\Pangas_24.jpeg,Pangas,0.694526,Silver Carp,0.063458,Shing,0.037282,True,True,True
+KU-BD-Fish (Khulna),Pangas,Pangas,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pangas\Pangas_25.jpeg,Pangas,0.82926,Shorputi,0.024303,Shing,0.021298,True,True,False
+KU-BD-Fish (Khulna),Pangas,Pangas,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pangas\Pangas_26.jpeg,Pangas,0.787711,Shorputi,0.028303,Shing,0.02818,True,True,False
+KU-BD-Fish (Khulna),Pangas,Pangas,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pangas\Pangas_27.jpeg,Pangas,0.802864,Shing,0.032415,Shorputi,0.026417,True,True,False
+KU-BD-Fish (Khulna),Pangas,Pangas,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pangas\Pangas_28.jpeg,Pangas,0.828604,Shing,0.024611,Shorputi,0.023725,True,True,False
+KU-BD-Fish (Khulna),Pangas,Pangas,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pangas\Pangas_29.jpeg,Pangas,0.844853,Shing,0.023561,Shorputi,0.021938,True,True,False
+KU-BD-Fish (Khulna),Pangas,Pangas,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pangas\Pangas_3.jpeg,Pangas,0.852691,Shing,0.02104,Shorputi,0.017797,True,True,False
+KU-BD-Fish (Khulna),Pangas,Pangas,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pangas\Pangas_30.jpeg,Pangas,0.787195,Shing,0.032282,Shorputi,0.027434,True,True,False
+KU-BD-Fish (Khulna),Pangas,Pangas,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pangas\Pangas_31.jpeg,Pangas,0.773582,Shorputi,0.029431,Shing,0.027415,True,True,False
+KU-BD-Fish (Khulna),Pangas,Pangas,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pangas\Pangas_32.jpeg,Pangas,0.791961,Shing,0.035502,Shorputi,0.030791,True,True,False
+KU-BD-Fish (Khulna),Pangas,Pangas,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pangas\Pangas_33.jpeg,Pangas,0.789246,Shing,0.029468,Shorputi,0.028234,True,True,False
+KU-BD-Fish (Khulna),Pangas,Pangas,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pangas\Pangas_34.jpeg,Pangas,0.789605,Shing,0.031446,Shorputi,0.029983,True,True,False
+KU-BD-Fish (Khulna),Pangas,Pangas,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pangas\Pangas_35.jpeg,Pangas,0.708775,Silver Carp,0.047338,Shorputi,0.036195,True,True,False
+KU-BD-Fish (Khulna),Pangas,Pangas,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pangas\Pangas_36.jpeg,Pangas,0.842365,Shing,0.023952,Shorputi,0.023163,True,True,False
+KU-BD-Fish (Khulna),Pangas,Pangas,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pangas\Pangas_37.jpeg,Pangas,0.788315,Shing,0.034006,Shorputi,0.029049,True,True,False
+KU-BD-Fish (Khulna),Pangas,Pangas,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pangas\Pangas_38.jpeg,Pangas,0.84622,Shing,0.023301,Shorputi,0.022829,True,True,False
+KU-BD-Fish (Khulna),Pangas,Pangas,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pangas\Pangas_39.jpeg,Pangas,0.863068,Shing,0.02317,Shorputi,0.020246,True,True,False
+KU-BD-Fish (Khulna),Pangas,Pangas,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pangas\Pangas_4.jpeg,Pangas,0.878232,Shing,0.017672,Shorputi,0.016282,True,True,False
+KU-BD-Fish (Khulna),Pangas,Pangas,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pangas\Pangas_40.jpeg,Pangas,0.720039,Shing,0.044635,Shorputi,0.035082,True,True,False
+KU-BD-Fish (Khulna),Pangas,Pangas,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pangas\Pangas_41.jpeg,Pangas,0.822936,Shing,0.025345,Shorputi,0.025066,True,True,False
+KU-BD-Fish (Khulna),Pangas,Pangas,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pangas\Pangas_42.jpeg,Pangas,0.812711,Shing,0.029524,Shorputi,0.023545,True,True,False
+KU-BD-Fish (Khulna),Pangas,Pangas,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pangas\Pangas_43.jpeg,Pangas,0.866141,Shing,0.020715,Shorputi,0.019657,True,True,False
+KU-BD-Fish (Khulna),Pangas,Pangas,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pangas\Pangas_5.jpeg,Pangas,0.819385,Shorputi,0.023931,Shing,0.022175,True,True,False
+KU-BD-Fish (Khulna),Pangas,Pangas,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pangas\Pangas_6.jpeg,Pangas,0.861659,Shing,0.022568,Shorputi,0.01807,True,True,False
+KU-BD-Fish (Khulna),Pangas,Pangas,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pangas\Pangas_7.jpeg,Pangas,0.787983,Shorputi,0.027543,Shing,0.026698,True,True,False
+KU-BD-Fish (Khulna),Pangas,Pangas,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pangas\Pangas_8.jpeg,Pangas,0.787442,Shorputi,0.02848,Shing,0.027165,True,True,False
+KU-BD-Fish (Khulna),Pangas,Pangas,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Pangas\Pangas_9.jpeg,Pangas,0.862917,Shing,0.021832,Shorputi,0.018645,True,True,False
+KU-BD-Fish (Khulna),Rui,Rui,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Rui\Rui_1.jpeg,Rui,0.745327,Shorputi,0.03308,Shing,0.028178,True,True,False
+KU-BD-Fish (Khulna),Rui,Rui,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Rui\Rui_10.jpeg,Rui,0.775479,Shing,0.023649,Shorputi,0.023272,True,True,False
+KU-BD-Fish (Khulna),Rui,Rui,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Rui\Rui_11.jpeg,Mrigel,0.67285,Rui,0.099445,Shing,0.031477,False,True,True
+KU-BD-Fish (Khulna),Rui,Rui,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Rui\Rui_12.jpeg,Rui,0.770551,Shing,0.02901,Shorputi,0.027796,True,True,False
+KU-BD-Fish (Khulna),Rui,Rui,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Rui\Rui_13.jpeg,Rui,0.75263,Shorputi,0.028158,Mrigel,0.027788,True,True,False
+KU-BD-Fish (Khulna),Rui,Rui,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Rui\Rui_14.jpeg,Rui,0.731362,Shorputi,0.029058,Shing,0.025551,True,True,False
+KU-BD-Fish (Khulna),Rui,Rui,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Rui\Rui_15.jpeg,Rui,0.784699,Shorputi,0.02584,Shing,0.025017,True,True,False
+KU-BD-Fish (Khulna),Rui,Rui,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Rui\Rui_16.jpeg,Rui,0.794083,Shing,0.027615,Shorputi,0.025466,True,True,False
+KU-BD-Fish (Khulna),Rui,Rui,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Rui\Rui_17.jpeg,Rui,0.755597,Shorputi,0.027385,Shing,0.024437,True,True,False
+KU-BD-Fish (Khulna),Rui,Rui,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Rui\Rui_18.jpeg,Rui,0.777754,Shorputi,0.030302,Shing,0.025632,True,True,False
+KU-BD-Fish (Khulna),Rui,Rui,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Rui\Rui_19.jpeg,Mrigel,0.39354,Rui,0.162497,Grass Carp,0.06331,False,True,True
+KU-BD-Fish (Khulna),Rui,Rui,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Rui\Rui_2.jpeg,Rui,0.746589,Shorputi,0.025518,Shing,0.025509,True,True,False
+KU-BD-Fish (Khulna),Rui,Rui,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Rui\Rui_20.jpeg,Mrigel,0.592584,Rui,0.127434,Shorputi,0.042071,False,True,True
+KU-BD-Fish (Khulna),Rui,Rui,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Rui\Rui_21.jpeg,Mrigel,0.477011,Rui,0.203151,Shorputi,0.046317,False,True,True
+KU-BD-Fish (Khulna),Rui,Rui,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Rui\Rui_22.jpeg,Rui,0.783584,Shorputi,0.027445,Shing,0.025843,True,True,False
+KU-BD-Fish (Khulna),Rui,Rui,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Rui\Rui_23.jpeg,Rui,0.397847,Mrigel,0.336775,Shorputi,0.039314,True,True,True
+KU-BD-Fish (Khulna),Rui,Rui,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Rui\Rui_24.jpeg,Rui,0.391724,Mrigel,0.29912,Shorputi,0.041392,True,True,True
+KU-BD-Fish (Khulna),Rui,Rui,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Rui\Rui_25.jpeg,Rui,0.458146,Mrigel,0.099782,Shorputi,0.058079,True,True,True
+KU-BD-Fish (Khulna),Rui,Rui,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Rui\Rui_26.jpeg,Rui,0.620967,Mrigel,0.125305,Shing,0.036429,True,True,True
+KU-BD-Fish (Khulna),Rui,Rui,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Rui\Rui_27.jpeg,Rui,0.738468,Shorputi,0.032668,Shing,0.026002,True,True,False
+KU-BD-Fish (Khulna),Rui,Rui,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Rui\Rui_28.jpeg,Rui,0.795811,Grass Carp,0.023881,Shorputi,0.022457,True,True,False
+KU-BD-Fish (Khulna),Rui,Rui,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Rui\Rui_29.jpeg,Rui,0.761636,Shorputi,0.032351,Shing,0.028943,True,True,False
+KU-BD-Fish (Khulna),Rui,Rui,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Rui\Rui_3.jpeg,Rui,0.68772,Katla,0.035518,Shorputi,0.03327,True,True,True
+KU-BD-Fish (Khulna),Rui,Rui,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Rui\Rui_30.jpeg,Rui,0.792328,Shorputi,0.030752,Shing,0.026567,True,True,False
+KU-BD-Fish (Khulna),Rui,Rui,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Rui\Rui_31.jpeg,Mrigel,0.353111,Rui,0.320208,Shorputi,0.04294,False,True,True
+KU-BD-Fish (Khulna),Rui,Rui,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Rui\Rui_32.jpeg,Mrigel,0.549428,Rui,0.168481,Shing,0.036448,False,True,True
+KU-BD-Fish (Khulna),Rui,Rui,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Rui\Rui_33.jpeg,Rui,0.640255,Mrigel,0.106412,Shorputi,0.030143,True,True,True
+KU-BD-Fish (Khulna),Rui,Rui,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Rui\Rui_34.jpeg,Rui,0.783397,Shorputi,0.028656,Shing,0.025717,True,True,False
+KU-BD-Fish (Khulna),Rui,Rui,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Rui\Rui_35.jpeg,Rui,0.397159,Mrigel,0.230605,Shorputi,0.04012,True,True,True
+KU-BD-Fish (Khulna),Rui,Rui,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Rui\Rui_36.jpeg,Rui,0.324392,Mrigel,0.318994,Shorputi,0.049852,True,True,True
+KU-BD-Fish (Khulna),Rui,Rui,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Rui\Rui_37.jpeg,Rui,0.740858,Grass Carp,0.04116,Shorputi,0.033693,True,True,False
+KU-BD-Fish (Khulna),Rui,Rui,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Rui\Rui_38.jpeg,Rui,0.394536,Mrigel,0.184665,Black Roi,0.071986,True,True,True
+KU-BD-Fish (Khulna),Rui,Rui,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Rui\Rui_39.jpeg,Rui,0.56143,Mrigel,0.113195,Shorputi,0.040286,True,True,True
+KU-BD-Fish (Khulna),Rui,Rui,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Rui\Rui_4.jpeg,Rui,0.730436,Shorputi,0.02776,Shing,0.026363,True,True,False
+KU-BD-Fish (Khulna),Rui,Rui,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Rui\Rui_40.jpeg,Rui,0.709444,Shorputi,0.032812,Mrigel,0.030549,True,True,False
+KU-BD-Fish (Khulna),Rui,Rui,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Rui\Rui_41.jpeg,Black Roi,0.752108,Rui,0.052861,Shorputi,0.02856,False,True,False
+KU-BD-Fish (Khulna),Rui,Rui,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Rui\Rui_42.jpeg,Rui,0.642887,Mrigel,0.053662,Black Roi,0.046397,True,True,True
+KU-BD-Fish (Khulna),Rui,Rui,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Rui\Rui_43.jpeg,Rui,0.630532,Mrigel,0.087912,Shorputi,0.038123,True,True,True
+KU-BD-Fish (Khulna),Rui,Rui,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Rui\Rui_44.jpeg,Rui,0.687132,Mrigel,0.048565,Shing,0.035358,True,True,True
+KU-BD-Fish (Khulna),Rui,Rui,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Rui\Rui_5.jpeg,Rui,0.798352,Shorputi,0.030107,Shing,0.023031,True,True,False
+KU-BD-Fish (Khulna),Rui,Rui,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Rui\Rui_6.jpeg,Rui,0.758738,Shorputi,0.025811,Shing,0.022396,True,True,False
+KU-BD-Fish (Khulna),Rui,Rui,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Rui\Rui_7.jpeg,Rui,0.715106,Katla,0.0345,Shorputi,0.031628,True,True,False
+KU-BD-Fish (Khulna),Rui,Rui,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Rui\Rui_8.jpeg,Rui,0.783232,Shorputi,0.031527,Shing,0.025427,True,True,False
+KU-BD-Fish (Khulna),Rui,Rui,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Rui\Rui_9.jpeg,Rui,0.7728,Shorputi,0.024263,Shing,0.02166,True,True,False
+KU-BD-Fish (Khulna),Shing,Shing,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shing\Shing 1.png,Shing,0.240487,Magur,0.156499,Shol,0.065163,True,True,True
+KU-BD-Fish (Khulna),Shing,Shing,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shing\Shing 10.png,Magur,0.384906,Shing,0.114542,Tarabaim,0.078963,False,True,True
+KU-BD-Fish (Khulna),Shing,Shing,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shing\Shing 11.png,Magur,0.612328,Shing,0.065695,Shorputi,0.035725,False,True,True
+KU-BD-Fish (Khulna),Shing,Shing,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shing\Shing 12.png,Magur,0.641127,Shing,0.055175,Shorputi,0.033396,False,True,True
+KU-BD-Fish (Khulna),Shing,Shing,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shing\Shing 13.png,Shing,0.200552,Magur,0.185861,Pangas,0.058128,True,True,True
+KU-BD-Fish (Khulna),Shing,Shing,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shing\Shing 2.png,Shing,0.148874,Magur,0.114253,Shorputi,0.057921,True,True,True
+KU-BD-Fish (Khulna),Shing,Shing,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shing\Shing 3.png,Magur,0.263672,Shing,0.184658,Black Roi,0.060676,False,True,True
+KU-BD-Fish (Khulna),Shing,Shing,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shing\Shing 4.png,Magur,0.183349,Shing,0.153351,Shol,0.115727,False,True,True
+KU-BD-Fish (Khulna),Shing,Shing,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shing\Shing 5.png,Magur,0.257292,Shing,0.14085,Shol,0.084749,False,True,True
+KU-BD-Fish (Khulna),Shing,Shing,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shing\Shing 6.png,Magur,0.244255,Shing,0.130195,Shorputi,0.057706,False,True,True
+KU-BD-Fish (Khulna),Shing,Shing,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shing\Shing 7.png,Magur,0.146745,Shing,0.140842,Shorputi,0.066738,False,True,True
+KU-BD-Fish (Khulna),Shing,Shing,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shing\Shing 8.png,Shing,0.12143,Shol,0.120618,Magur,0.092126,True,True,True
+KU-BD-Fish (Khulna),Shing,Shing,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shing\Shing 9.png,Magur,0.251434,Shing,0.148323,Shorputi,0.05574,False,True,True
+KU-BD-Fish (Khulna),Shing,Shing,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shing\Shing_1.jpeg,Shing,0.265545,Taki,0.227949,Magur,0.146363,True,True,True
+KU-BD-Fish (Khulna),Shing,Shing,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shing\Shing_10.jpeg,Magur,0.464379,Shing,0.120627,Taki,0.05486,False,True,True
+KU-BD-Fish (Khulna),Shing,Shing,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shing\Shing_11.jpeg,Magur,0.475844,Shing,0.199246,Shorputi,0.041657,False,True,True
+KU-BD-Fish (Khulna),Shing,Shing,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shing\Shing_12.jpeg,Magur,0.566045,Shing,0.13386,Shorputi,0.035379,False,True,True
+KU-BD-Fish (Khulna),Shing,Shing,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shing\Shing_14.jpeg,Shing,0.40237,Magur,0.184595,Black Roi,0.05947,True,True,True
+KU-BD-Fish (Khulna),Shing,Shing,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shing\Shing_15.jpeg,Magur,0.376391,Shing,0.141471,Black Roi,0.076048,False,True,True
+KU-BD-Fish (Khulna),Shing,Shing,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shing\Shing_17.jpeg,Taki,0.25773,Shing,0.140622,Magur,0.05656,False,True,True
+KU-BD-Fish (Khulna),Shing,Shing,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shing\Shing_19.jpeg,Shing,0.254801,Black Roi,0.1745,Taki,0.093374,True,True,True
+KU-BD-Fish (Khulna),Shing,Shing,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shing\Shing_2.jpeg,Shing,0.210038,Taki,0.186294,Tengra,0.164375,True,True,True
+KU-BD-Fish (Khulna),Shing,Shing,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shing\Shing_20.jpeg,Magur,0.258109,Shing,0.186576,Shorputi,0.056426,False,True,True
+KU-BD-Fish (Khulna),Shing,Shing,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shing\Shing_21.jpeg,Magur,0.390011,Shing,0.122318,Taki,0.05966,False,True,True
+KU-BD-Fish (Khulna),Shing,Shing,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shing\Shing_22.jpeg,Shing,0.228429,Magur,0.16526,Tengra,0.097188,True,True,True
+KU-BD-Fish (Khulna),Shing,Shing,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shing\Shing_23.jpeg,Taki,0.556906,Shing,0.092359,Black Roi,0.054102,False,True,True
+KU-BD-Fish (Khulna),Shing,Shing,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shing\Shing_24.jpeg,Taki,0.53921,Magur,0.079801,Shing,0.077689,False,True,True
+KU-BD-Fish (Khulna),Shing,Shing,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shing\Shing_25.jpeg,Shing,0.548499,Magur,0.098508,Black Roi,0.068144,True,True,True
+KU-BD-Fish (Khulna),Shing,Shing,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shing\Shing_26.jpeg,Shing,0.402769,Magur,0.242091,Black Roi,0.049672,True,True,True
+KU-BD-Fish (Khulna),Shing,Shing,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shing\Shing_27.jpeg,Magur,0.428947,Shing,0.135406,Taki,0.069524,False,True,True
+KU-BD-Fish (Khulna),Shing,Shing,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shing\Shing_28.jpeg,Magur,0.390866,Shing,0.24577,Shorputi,0.042809,False,True,True
+KU-BD-Fish (Khulna),Shing,Shing,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shing\Shing_29.jpeg,Magur,0.259358,Shing,0.242675,Taki,0.086323,False,True,True
+KU-BD-Fish (Khulna),Shing,Shing,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shing\Shing_3.jpeg,Shing,0.373478,Magur,0.296801,Shorputi,0.0388,True,True,True
+KU-BD-Fish (Khulna),Shing,Shing,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shing\Shing_30.jpeg,Magur,0.365988,Shing,0.267384,Shorputi,0.044386,False,True,True
+KU-BD-Fish (Khulna),Shing,Shing,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shing\Shing_31.jpeg,Tengra,0.410987,Shing,0.102122,Magur,0.074993,False,True,True
+KU-BD-Fish (Khulna),Shing,Shing,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shing\Shing_32.jpeg,Magur,0.716484,Shing,0.063677,Shorputi,0.024867,False,True,False
+KU-BD-Fish (Khulna),Shing,Shing,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shing\Shing_33.jpeg,Magur,0.672344,Shing,0.07087,Shorputi,0.029515,False,True,True
+KU-BD-Fish (Khulna),Shing,Shing,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shing\Shing_34.jpeg,Tengra,0.603009,Shing,0.087746,Magur,0.045359,False,True,True
+KU-BD-Fish (Khulna),Shing,Shing,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shing\Shing_35.jpeg,Magur,0.392805,Shing,0.17057,Black Roi,0.051354,False,True,True
+KU-BD-Fish (Khulna),Shing,Shing,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shing\Shing_36.jpeg,Magur,0.525142,Shing,0.07344,Black Roi,0.043242,False,True,True
+KU-BD-Fish (Khulna),Shing,Shing,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shing\Shing_37.jpeg,Tengra,0.348353,Shing,0.134481,Magur,0.123714,False,True,True
+KU-BD-Fish (Khulna),Shing,Shing,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shing\Shing_38.jpeg,Magur,0.606629,Shing,0.08532,Tengra,0.043385,False,True,True
+KU-BD-Fish (Khulna),Shing,Shing,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shing\Shing_39.jpeg,Tengra,0.309769,Taki,0.155059,Shing,0.110892,False,True,True
+KU-BD-Fish (Khulna),Shing,Shing,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shing\Shing_4.jpeg,Magur,0.376155,Shing,0.319049,Shorputi,0.038803,False,True,True
+KU-BD-Fish (Khulna),Shing,Shing,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shing\Shing_40.jpeg,Magur,0.394062,Shing,0.09394,Shorputi,0.056698,False,True,True
+KU-BD-Fish (Khulna),Shing,Shing,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shing\Shing_41.jpeg,Magur,0.337502,Shing,0.175245,Tengra,0.067378,False,True,True
+KU-BD-Fish (Khulna),Shing,Shing,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shing\Shing_42.jpeg,Shing,0.239247,Magur,0.18343,Tengra,0.168195,True,True,True
+KU-BD-Fish (Khulna),Shing,Shing,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shing\Shing_43.jpeg,Tengra,0.3283,Shing,0.204064,Magur,0.171943,False,True,True
+KU-BD-Fish (Khulna),Shing,Shing,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shing\Shing_44.jpeg,Magur,0.341056,Shing,0.254031,Tengra,0.09751,False,True,True
+KU-BD-Fish (Khulna),Shing,Shing,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shing\Shing_45.jpeg,Tengra,0.487475,Shing,0.115821,Shorputi,0.052947,False,True,True
+KU-BD-Fish (Khulna),Shing,Shing,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shing\Shing_46.jpeg,Tengra,0.442578,Shing,0.157718,Shorputi,0.058009,False,True,True
+KU-BD-Fish (Khulna),Shing,Shing,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shing\Shing_47.jpeg,Shing,0.381782,Magur,0.19123,Shorputi,0.045268,True,True,True
+KU-BD-Fish (Khulna),Shing,Shing,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shing\Shing_48.jpeg,Shing,0.420305,Magur,0.145301,Tengra,0.066529,True,True,True
+KU-BD-Fish (Khulna),Shing,Shing,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shing\Shing_49.jpeg,Magur,0.279474,Shing,0.202146,Tengra,0.147355,False,True,True
+KU-BD-Fish (Khulna),Shing,Shing,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shing\Shing_5.jpeg,Magur,0.314499,Shing,0.144448,Black Roi,0.070287,False,True,True
+KU-BD-Fish (Khulna),Shing,Shing,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shing\Shing_50.jpeg,Shing,0.495672,Tengra,0.095644,Magur,0.095297,True,True,True
+KU-BD-Fish (Khulna),Shing,Shing,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shing\Shing_51.jpeg,Magur,0.33165,Taki,0.113782,Shing,0.086806,False,True,True
+KU-BD-Fish (Khulna),Shing,Shing,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shing\Shing_6.jpeg,Magur,0.329494,Shing,0.250789,Nile Telapiya,0.048725,False,True,True
+KU-BD-Fish (Khulna),Shing,Shing,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shing\Shing_7.jpeg,Magur,0.486083,Shing,0.111933,Boal,0.058991,False,True,True
+KU-BD-Fish (Khulna),Shing,Shing,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shing\Shing_8.jpeg,Magur,0.619129,Shing,0.072347,Shorputi,0.032077,False,True,True
+KU-BD-Fish (Khulna),Shing,Shing,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shing\Shing_9.jpeg,Magur,0.423094,Shing,0.15778,Shorputi,0.05283,False,True,True
+KU-BD-Fish (Khulna),Silver,Silver Carp,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Silver Carp\Silver_Carp_1.jpeg,Silver Carp,0.926252,Shorputi,0.009855,Shing,0.008455,True,True,False
+KU-BD-Fish (Khulna),Silver,Silver Carp,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Silver Carp\Silver_Carp_10.jpeg,Silver Carp,0.917212,Shing,0.012116,Shorputi,0.009645,True,True,False
+KU-BD-Fish (Khulna),Silver,Silver Carp,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Silver Carp\Silver_Carp_11.jpeg,Silver Carp,0.919672,Shorputi,0.010294,Shing,0.009121,True,True,False
+KU-BD-Fish (Khulna),Silver,Silver Carp,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Silver Carp\Silver_Carp_12.jpeg,Silver Carp,0.920253,Shorputi,0.010382,Shing,0.010022,True,True,False
+KU-BD-Fish (Khulna),Silver,Silver Carp,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Silver Carp\Silver_Carp_13.jpeg,Silver Carp,0.878052,Grass Carp,0.01437,Shorputi,0.013429,True,True,False
+KU-BD-Fish (Khulna),Silver,Silver Carp,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Silver Carp\Silver_Carp_14.jpeg,Silver Carp,0.904079,Shing,0.012033,Shorputi,0.011013,True,True,False
+KU-BD-Fish (Khulna),Silver,Silver Carp,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Silver Carp\Silver_Carp_15.jpeg,Grass Carp,0.798678,Mrigel,0.051594,Common Carp,0.02701,False,False,False
+KU-BD-Fish (Khulna),Silver,Silver Carp,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Silver Carp\Silver_Carp_16.jpeg,Grass Carp,0.943889,Shorputi,0.007883,Shing,0.00635,False,False,False
+KU-BD-Fish (Khulna),Silver,Silver Carp,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Silver Carp\Silver_Carp_17.jpeg,Grass Carp,0.873832,Mrigel,0.031354,Shorputi,0.016827,False,False,False
+KU-BD-Fish (Khulna),Silver,Silver Carp,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Silver Carp\Silver_Carp_18.jpeg,Grass Carp,0.891515,Mrigel,0.032545,Shorputi,0.012415,False,False,False
+KU-BD-Fish (Khulna),Silver,Silver Carp,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Silver Carp\Silver_Carp_19.jpeg,Grass Carp,0.903853,Shorputi,0.012402,Mrigel,0.009706,False,False,False
+KU-BD-Fish (Khulna),Silver,Silver Carp,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Silver Carp\Silver_Carp_2.jpeg,Silver Carp,0.912735,Shing,0.012367,Shorputi,0.009622,True,True,False
+KU-BD-Fish (Khulna),Silver,Silver Carp,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Silver Carp\Silver_Carp_20.jpeg,Grass Carp,0.758173,Mrigel,0.057261,Common Carp,0.041998,False,False,False
+KU-BD-Fish (Khulna),Silver,Silver Carp,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Silver Carp\Silver_Carp_21.jpeg,Grass Carp,0.94281,Shorputi,0.008835,Mrigel,0.006336,False,False,False
+KU-BD-Fish (Khulna),Silver,Silver Carp,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Silver Carp\Silver_Carp_22.jpeg,Grass Carp,0.878562,Mrigel,0.035349,Shorputi,0.013553,False,False,False
+KU-BD-Fish (Khulna),Silver,Silver Carp,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Silver Carp\Silver_Carp_23.jpeg,Silver Carp,0.917268,Shing,0.012591,Shorputi,0.009474,True,True,False
+KU-BD-Fish (Khulna),Silver,Silver Carp,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Silver Carp\Silver_Carp_24.jpeg,Silver Carp,0.876961,Grass Carp,0.028454,Shing,0.015133,True,True,False
+KU-BD-Fish (Khulna),Silver,Silver Carp,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Silver Carp\Silver_Carp_25.jpeg,Silver Carp,0.922655,Shing,0.011091,Shorputi,0.009729,True,True,False
+KU-BD-Fish (Khulna),Silver,Silver Carp,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Silver Carp\Silver_Carp_26.jpeg,Silver Carp,0.914056,Shing,0.012246,Shorputi,0.011461,True,True,False
+KU-BD-Fish (Khulna),Silver,Silver Carp,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Silver Carp\Silver_Carp_27.jpeg,Silver Carp,0.917881,Shing,0.012033,Grass Carp,0.011055,True,True,False
+KU-BD-Fish (Khulna),Silver,Silver Carp,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Silver Carp\Silver_Carp_28.jpeg,Silver Carp,0.936644,Shing,0.010361,Shorputi,0.008039,True,True,False
+KU-BD-Fish (Khulna),Silver,Silver Carp,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Silver Carp\Silver_Carp_29.jpeg,Silver Carp,0.939926,Shing,0.009176,Shorputi,0.008313,True,True,False
+KU-BD-Fish (Khulna),Silver,Silver Carp,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Silver Carp\Silver_Carp_3.jpeg,Silver Carp,0.914783,Shing,0.01122,Shorputi,0.009832,True,True,False
+KU-BD-Fish (Khulna),Silver,Silver Carp,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Silver Carp\Silver_Carp_30.jpeg,Silver Carp,0.916757,Shing,0.012304,Shorputi,0.009658,True,True,False
+KU-BD-Fish (Khulna),Silver,Silver Carp,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Silver Carp\Silver_Carp_31.jpeg,Silver Carp,0.938329,Shing,0.008471,Shorputi,0.008121,True,True,False
+KU-BD-Fish (Khulna),Silver,Silver Carp,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Silver Carp\Silver_Carp_32.jpeg,Silver Carp,0.921943,Shing,0.011324,Shorputi,0.010218,True,True,False
+KU-BD-Fish (Khulna),Silver,Silver Carp,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Silver Carp\Silver_Carp_33.jpeg,Silver Carp,0.904889,Shing,0.017394,Shorputi,0.011051,True,True,False
+KU-BD-Fish (Khulna),Silver,Silver Carp,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Silver Carp\Silver_Carp_34.jpeg,Silver Carp,0.938145,Shing,0.007789,Shorputi,0.007331,True,True,False
+KU-BD-Fish (Khulna),Silver,Silver Carp,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Silver Carp\Silver_Carp_35.jpeg,Silver Carp,0.92554,Shing,0.013276,Shorputi,0.009517,True,True,False
+KU-BD-Fish (Khulna),Silver,Silver Carp,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Silver Carp\Silver_Carp_36.jpeg,Silver Carp,0.911287,Shing,0.012152,Shorputi,0.009759,True,True,False
+KU-BD-Fish (Khulna),Silver,Silver Carp,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Silver Carp\Silver_Carp_37.jpeg,Silver Carp,0.860445,Grass Carp,0.022671,Shing,0.016137,True,True,False
+KU-BD-Fish (Khulna),Silver,Silver Carp,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Silver Carp\Silver_Carp_38.jpeg,Silver Carp,0.919646,Shing,0.011728,Shorputi,0.009186,True,True,False
+KU-BD-Fish (Khulna),Silver,Silver Carp,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Silver Carp\Silver_Carp_39.jpeg,Silver Carp,0.918261,Shing,0.013381,Grass Carp,0.010874,True,True,False
+KU-BD-Fish (Khulna),Silver,Silver Carp,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Silver Carp\Silver_Carp_4.jpeg,Silver Carp,0.922746,Shorputi,0.009281,Shing,0.009236,True,True,False
+KU-BD-Fish (Khulna),Silver,Silver Carp,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Silver Carp\Silver_Carp_40.jpeg,Silver Carp,0.918566,Shing,0.012243,Shorputi,0.009909,True,True,False
+KU-BD-Fish (Khulna),Silver,Silver Carp,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Silver Carp\Silver_Carp_41.jpeg,Silver Carp,0.904001,Shing,0.013621,Grass Carp,0.010806,True,True,False
+KU-BD-Fish (Khulna),Silver,Silver Carp,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Silver Carp\Silver_Carp_42.jpeg,Silver Carp,0.925409,Shing,0.009012,Shorputi,0.008565,True,True,False
+KU-BD-Fish (Khulna),Silver,Silver Carp,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Silver Carp\Silver_Carp_5.jpeg,Silver Carp,0.933369,Shing,0.009435,Shorputi,0.008501,True,True,False
+KU-BD-Fish (Khulna),Silver,Silver Carp,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Silver Carp\Silver_Carp_6.jpeg,Silver Carp,0.939555,Shing,0.008416,Shorputi,0.007847,True,True,False
+KU-BD-Fish (Khulna),Silver,Silver Carp,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Silver Carp\Silver_Carp_7.jpeg,Silver Carp,0.915326,Shing,0.011378,Shorputi,0.010033,True,True,False
+KU-BD-Fish (Khulna),Silver,Silver Carp,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Silver Carp\Silver_Carp_8.jpeg,Silver Carp,0.904108,Shorputi,0.011959,Shing,0.009832,True,True,False
+KU-BD-Fish (Khulna),Silver,Silver Carp,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Silver Carp\Silver_Carp_9.jpeg,Silver Carp,0.90871,Shing,0.012213,Shorputi,0.010364,True,True,False
+KU-BD-Fish (Khulna),Sorputi,Shorputi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shorputi\Sorputi 1.png,Common Carp,0.323584,Puti,0.083253,Ilish,0.073318,False,False,True
+KU-BD-Fish (Khulna),Sorputi,Shorputi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shorputi\Sorputi 10.png,Grass Carp,0.180212,Shorputi,0.10122,Shing,0.071648,False,True,True
+KU-BD-Fish (Khulna),Sorputi,Shorputi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shorputi\Sorputi 11.png,Common Carp,0.180061,Shorputi,0.086234,Ilish,0.080241,False,True,True
+KU-BD-Fish (Khulna),Sorputi,Shorputi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shorputi\Sorputi 12.png,Common Carp,0.275363,Ilish,0.074746,Shorputi,0.074458,False,True,True
+KU-BD-Fish (Khulna),Sorputi,Shorputi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shorputi\Sorputi 13.png,Grass Carp,0.251697,Shorputi,0.096855,Mrigel,0.088464,False,True,True
+KU-BD-Fish (Khulna),Sorputi,Shorputi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shorputi\Sorputi 14.png,Grass Carp,0.51963,Shorputi,0.07687,DeshiPuti,0.048564,False,True,True
+KU-BD-Fish (Khulna),Sorputi,Shorputi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shorputi\Sorputi 15.png,Ilish,0.212688,Grass Carp,0.208216,Shorputi,0.095512,False,True,True
+KU-BD-Fish (Khulna),Sorputi,Shorputi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shorputi\Sorputi 2.png,Common Carp,0.157565,Ilish,0.095367,Shorputi,0.088248,False,True,True
+KU-BD-Fish (Khulna),Sorputi,Shorputi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shorputi\Sorputi 3.png,Rui,0.357958,Shorputi,0.065671,DeshiPuti,0.053419,False,True,True
+KU-BD-Fish (Khulna),Sorputi,Shorputi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shorputi\Sorputi 4.png,Common Carp,0.10156,DeshiPuti,0.094896,Shorputi,0.094712,False,True,True
+KU-BD-Fish (Khulna),Sorputi,Shorputi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shorputi\Sorputi 5.png,Common Carp,0.139721,Shorputi,0.106886,DeshiPuti,0.07412,False,True,True
+KU-BD-Fish (Khulna),Sorputi,Shorputi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shorputi\Sorputi 6.png,Grass Carp,0.546212,Shorputi,0.078464,DeshiPuti,0.035261,False,True,True
+KU-BD-Fish (Khulna),Sorputi,Shorputi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shorputi\Sorputi 7.png,Grass Carp,0.203002,DeshiPuti,0.111968,Shorputi,0.102662,False,True,True
+KU-BD-Fish (Khulna),Sorputi,Shorputi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shorputi\Sorputi 8.png,Ilish,0.118913,Shorputi,0.106117,Grass Carp,0.085535,False,True,True
+KU-BD-Fish (Khulna),Sorputi,Shorputi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shorputi\Sorputi 9.png,Puti,0.150999,Grass Carp,0.13343,Ilish,0.123047,False,False,True
+KU-BD-Fish (Khulna),Sorputi,Shorputi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shorputi\Sorputi_1.jpeg,Grass Carp,0.925774,Shorputi,0.013875,Black Roi,0.007835,False,True,False
+KU-BD-Fish (Khulna),Sorputi,Shorputi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shorputi\Sorputi_10.jpeg,Grass Carp,0.843034,Mrigel,0.035608,Shorputi,0.018856,False,True,False
+KU-BD-Fish (Khulna),Sorputi,Shorputi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shorputi\Sorputi_11.jpeg,Grass Carp,0.944776,Shorputi,0.009341,Shing,0.005933,False,True,False
+KU-BD-Fish (Khulna),Sorputi,Shorputi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shorputi\Sorputi_12.jpeg,Grass Carp,0.266321,Common Carp,0.219455,Mrigel,0.168169,False,False,True
+KU-BD-Fish (Khulna),Sorputi,Shorputi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shorputi\Sorputi_13.jpeg,Common Carp,0.271306,Grass Carp,0.171094,Mrigel,0.110111,False,False,True
+KU-BD-Fish (Khulna),Sorputi,Shorputi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shorputi\Sorputi_14.jpeg,Grass Carp,0.575648,Mrigel,0.066031,Shorputi,0.05113,False,True,True
+KU-BD-Fish (Khulna),Sorputi,Shorputi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shorputi\Sorputi_15.jpeg,Grass Carp,0.28989,Common Carp,0.120609,Black Roi,0.120206,False,False,True
+KU-BD-Fish (Khulna),Sorputi,Shorputi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shorputi\Sorputi_2.jpeg,Common Carp,0.454264,Grass Carp,0.154403,Shorputi,0.060075,False,True,True
+KU-BD-Fish (Khulna),Sorputi,Shorputi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shorputi\Sorputi_3.jpeg,Grass Carp,0.51267,Common Carp,0.108671,Shorputi,0.060756,False,True,True
+KU-BD-Fish (Khulna),Sorputi,Shorputi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shorputi\Sorputi_4.jpeg,Grass Carp,0.569734,Shorputi,0.07631,DeshiPuti,0.04159,False,True,True
+KU-BD-Fish (Khulna),Sorputi,Shorputi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shorputi\Sorputi_5.jpeg,Common Carp,0.569072,Grass Carp,0.070603,Shing,0.056028,False,False,True
+KU-BD-Fish (Khulna),Sorputi,Shorputi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shorputi\Sorputi_6.jpeg,Common Carp,0.255882,Mrigel,0.192515,Grass Carp,0.153073,False,False,True
+KU-BD-Fish (Khulna),Sorputi,Shorputi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shorputi\Sorputi_7.jpeg,Grass Carp,0.319418,Mrigel,0.14944,Common Carp,0.095992,False,False,True
+KU-BD-Fish (Khulna),Sorputi,Shorputi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shorputi\Sorputi_8.jpeg,Grass Carp,0.643839,Mrigel,0.062184,Shorputi,0.03912,False,True,True
+KU-BD-Fish (Khulna),Sorputi,Shorputi,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Shorputi\Sorputi_9.jpeg,Grass Carp,0.438149,Common Carp,0.114295,Shorputi,0.05597,False,True,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki 1.png,Shing,0.266558,Magur,0.1772,Aair,0.050916,False,False,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki 10.png,Shing,0.23727,Aair,0.120092,Grass Carp,0.066764,False,False,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki 11.png,Shing,0.313894,Shorputi,0.053215,Black Roi,0.051385,False,False,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki 2.png,Shing,0.393767,Aair,0.117557,Shorputi,0.051089,False,False,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki 3.png,Shing,0.19611,Aair,0.165678,Shorputi,0.060861,False,False,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki 4.png,Aair,0.305376,Shing,0.249529,Shorputi,0.047617,False,False,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki 5.png,Shing,0.223932,Shorputi,0.057698,Magur,0.057007,False,False,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki 6.png,Shing,0.269611,Aair,0.188507,Tengra,0.079383,False,False,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki 7.png,Shing,0.673291,Magur,0.039416,Shorputi,0.033722,False,False,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki 8.png,Shing,0.673482,Aair,0.039076,Shorputi,0.033695,False,False,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki 9.png,Shing,0.28541,Aair,0.162998,Nile Telapiya,0.061699,False,False,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki_1.jpeg,Shing,0.781324,Shorputi,0.027002,Mrigel,0.01577,False,False,False
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki_10.jpeg,Shing,0.568272,Mrigel,0.060589,Pangas,0.050115,False,False,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki_11.jpeg,Shing,0.679303,Tengra,0.155079,Shorputi,0.029044,False,False,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki_12.jpeg,Shing,0.424689,Pangas,0.078278,Shorputi,0.062777,False,False,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki_13.jpeg,Shing,0.68719,Black Roi,0.090743,Shorputi,0.03436,False,False,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki_14.jpeg,Shing,0.263036,Taki,0.154669,Black Roi,0.085239,False,True,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki_15.jpeg,Shing,0.608461,Black Roi,0.053764,Shorputi,0.037988,False,False,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki_16.jpeg,Shing,0.651731,Black Roi,0.050676,Shorputi,0.040164,False,False,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki_17.jpeg,Shing,0.437998,Black Roi,0.070171,Shorputi,0.06706,False,False,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki_18.jpeg,Shing,0.500081,Mrigel,0.081066,Shorputi,0.052065,False,False,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki_19.jpeg,Shing,0.523609,Mrigel,0.112117,Aair,0.047053,False,False,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki_2.jpeg,Shing,0.693444,Tengra,0.059431,Shorputi,0.039346,False,False,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki_20.jpeg,Aair,0.209647,Shing,0.147657,Mrigel,0.115271,False,False,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki_21.jpeg,Shing,0.346938,Aair,0.091073,Shorputi,0.059784,False,False,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki_22.jpeg,Shing,0.2901,Taki,0.067433,Pabda,0.064635,False,True,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki_23.jpeg,Shing,0.415001,Aair,0.089629,Shorputi,0.063753,False,False,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki_24.jpeg,Shing,0.42672,Black Roi,0.130517,Mrigel,0.06772,False,False,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki_25.jpeg,Shing,0.319981,Mrigel,0.086774,Shorputi,0.060077,False,False,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki_26.jpeg,Mrigel,0.331938,Shing,0.20158,Tengra,0.100173,False,False,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki_27.jpeg,Mrigel,0.527612,Shing,0.098867,Aair,0.053954,False,False,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki_28.jpeg,Pabda,0.178988,Shing,0.129743,Shorputi,0.061963,False,False,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki_29.jpeg,Shing,0.281114,Tengra,0.21673,Shorputi,0.061848,False,False,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki_3.jpeg,Tengra,0.324817,Shing,0.14319,Aair,0.098094,False,False,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki_30.jpeg,Shing,0.352783,Aair,0.170528,Shorputi,0.057297,False,False,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki_31.jpeg,Tengra,0.206687,Shing,0.190755,Shorputi,0.070794,False,False,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki_32.jpeg,Tengra,0.416505,Shing,0.12249,Shorputi,0.054289,False,False,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki_33.jpeg,Shing,0.290133,Tengra,0.173623,Shorputi,0.067103,False,False,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki_34.jpeg,Shing,0.322959,Tengra,0.314203,Shorputi,0.05634,False,False,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki_35.jpeg,Shing,0.252754,Tengra,0.159724,Aair,0.152838,False,False,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki_36.jpeg,Shing,0.568624,Aair,0.090834,Shorputi,0.046311,False,False,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki_37.jpeg,Shing,0.180143,Magur,0.102716,Taki,0.074953,False,True,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki_38.jpeg,Shing,0.360719,Mrigel,0.072778,Shorputi,0.058851,False,False,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki_39.jpeg,Shing,0.158868,Aair,0.128981,Tengra,0.098358,False,False,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki_4.jpeg,Shing,0.904044,Tengra,0.025451,Shorputi,0.013015,False,False,False
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki_40.jpeg,Shing,0.194585,Mrigel,0.107235,Shorputi,0.079796,False,False,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki_41.jpeg,Shing,0.309258,Tengra,0.128855,Mrigel,0.089705,False,False,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki_42.jpeg,Shing,0.353028,Magur,0.127534,Shorputi,0.059488,False,False,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki_43.jpeg,Shing,0.24786,Tengra,0.219946,Mrigel,0.071207,False,False,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki_44.jpeg,Mrigel,0.193957,Tengra,0.16236,Shing,0.144527,False,False,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki_45.jpeg,Shing,0.293106,Tengra,0.265515,Mrigel,0.055449,False,False,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki_46.jpeg,Tengra,0.683651,Shing,0.065709,Shorputi,0.035431,False,False,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki_47.jpeg,Tengra,0.236004,Shing,0.172552,Tarabaim,0.068627,False,False,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki_48.jpeg,Shing,0.247792,Tengra,0.096048,Black Roi,0.081906,False,False,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki_49.jpeg,Shing,0.209924,Mrigel,0.154516,Tengra,0.120464,False,False,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki_5.jpeg,Mrigel,0.546276,Shing,0.086114,Pangas,0.046272,False,False,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki_50.jpeg,Tengra,0.594127,Mrigel,0.072334,Shing,0.066918,False,False,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki_51.jpeg,Tengra,0.177874,Shing,0.167199,Mrigel,0.128167,False,False,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki_52.jpeg,Mrigel,0.274589,Shing,0.150007,Black Roi,0.089563,False,False,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki_53.jpeg,Shing,0.286853,Tengra,0.157519,Shorputi,0.059364,False,False,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki_54.jpeg,Tengra,0.456674,Shing,0.177514,Shorputi,0.049678,False,False,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki_55.jpeg,Tengra,0.679874,Shing,0.052865,Aair,0.03813,False,False,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki_56.jpeg,Tengra,0.47366,Mrigel,0.125384,Shing,0.066462,False,False,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki_57.jpeg,Shing,0.354502,Tengra,0.087166,Black Roi,0.061405,False,False,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki_58.jpeg,Shing,0.440848,Black Roi,0.089146,Taki,0.054849,False,True,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki_59.jpeg,Shing,0.749143,Black Roi,0.050229,Shorputi,0.029134,False,False,False
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki_6.jpeg,Mrigel,0.212061,Shing,0.18042,Pangas,0.05873,False,False,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki_60.jpeg,Shing,0.428693,Magur,0.065726,Shorputi,0.062175,False,False,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki_7.jpeg,Shing,0.473246,Mrigel,0.066983,Tengra,0.066519,False,False,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki_8.jpeg,Shing,0.626532,Tengra,0.079217,Shorputi,0.040665,False,False,True
+KU-BD-Fish (Khulna),Taki,Taki,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Taki\Taki_9.jpeg,Shing,0.850713,Grass Carp,0.025132,Shorputi,0.018599,False,False,False
+KU-BD-Fish (Khulna),Telapia,Telapiya,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Telapiya\Telapia_1.jpeg,Nile Telapiya,0.799505,Shing,0.032304,Telapiya,0.032144,False,True,False
+KU-BD-Fish (Khulna),Telapia,Telapiya,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Telapiya\Telapia_10.jpeg,Nile Telapiya,0.908297,Shing,0.013824,Shorputi,0.013198,False,False,False
+KU-BD-Fish (Khulna),Telapia,Telapiya,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Telapiya\Telapia_11.jpeg,Nile Telapiya,0.322617,Telapiya,0.199879,Mrigel,0.079626,False,True,True
+KU-BD-Fish (Khulna),Telapia,Telapiya,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Telapiya\Telapia_12.jpeg,Nile Telapiya,0.883659,Shing,0.017639,Shorputi,0.015839,False,False,False
+KU-BD-Fish (Khulna),Telapia,Telapiya,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Telapiya\Telapia_13.jpeg,Nile Telapiya,0.899404,Shing,0.015582,Shorputi,0.014254,False,False,False
+KU-BD-Fish (Khulna),Telapia,Telapiya,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Telapiya\Telapia_14.jpeg,Nile Telapiya,0.898327,Shorputi,0.015518,Shing,0.013037,False,False,False
+KU-BD-Fish (Khulna),Telapia,Telapiya,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Telapiya\Telapia_15.jpeg,Nile Telapiya,0.868277,Shing,0.02027,Shorputi,0.017009,False,False,False
+KU-BD-Fish (Khulna),Telapia,Telapiya,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Telapiya\Telapia_16.jpeg,Nile Telapiya,0.877112,Shing,0.018258,Shorputi,0.01725,False,False,False
+KU-BD-Fish (Khulna),Telapia,Telapiya,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Telapiya\Telapia_17.jpeg,Nile Telapiya,0.644215,Telapiya,0.109631,Shing,0.037503,False,True,True
+KU-BD-Fish (Khulna),Telapia,Telapiya,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Telapiya\Telapia_18.jpeg,Nile Telapiya,0.591731,Telapiya,0.077421,Shing,0.040056,False,True,True
+KU-BD-Fish (Khulna),Telapia,Telapiya,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Telapiya\Telapia_19.jpeg,Nile Telapiya,0.92892,Shorputi,0.011205,Shing,0.009616,False,False,False
+KU-BD-Fish (Khulna),Telapia,Telapiya,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Telapiya\Telapia_2.jpeg,Nile Telapiya,0.759832,Telapiya,0.035842,Shing,0.031915,False,True,False
+KU-BD-Fish (Khulna),Telapia,Telapiya,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Telapiya\Telapia_20.jpeg,Nile Telapiya,0.915124,Shing,0.012331,Shorputi,0.012151,False,False,False
+KU-BD-Fish (Khulna),Telapia,Telapiya,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Telapiya\Telapia_21.jpeg,Nile Telapiya,0.898916,Shorputi,0.014433,Shing,0.013987,False,False,False
+KU-BD-Fish (Khulna),Telapia,Telapiya,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Telapiya\Telapia_22.jpeg,Nile Telapiya,0.85706,Shorputi,0.022012,Shing,0.017493,False,False,False
+KU-BD-Fish (Khulna),Telapia,Telapiya,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Telapiya\Telapia_23.jpeg,Nile Telapiya,0.836692,Telapiya,0.02284,Shorputi,0.022437,False,True,False
+KU-BD-Fish (Khulna),Telapia,Telapiya,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Telapiya\Telapia_24.jpeg,Nile Telapiya,0.899403,Shorputi,0.015099,Shing,0.014817,False,False,False
+KU-BD-Fish (Khulna),Telapia,Telapiya,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Telapiya\Telapia_25.jpeg,Nile Telapiya,0.941582,Shing,0.010105,Shorputi,0.008686,False,False,False
+KU-BD-Fish (Khulna),Telapia,Telapiya,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Telapiya\Telapia_26.jpeg,Nile Telapiya,0.772492,Shorputi,0.026152,Shing,0.025387,False,False,False
+KU-BD-Fish (Khulna),Telapia,Telapiya,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Telapiya\Telapia_27.jpeg,Nile Telapiya,0.866218,Shing,0.020177,Shorputi,0.019852,False,False,False
+KU-BD-Fish (Khulna),Telapia,Telapiya,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Telapiya\Telapia_28.jpeg,Nile Telapiya,0.820614,Shorputi,0.025095,Telapiya,0.021634,False,True,False
+KU-BD-Fish (Khulna),Telapia,Telapiya,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Telapiya\Telapia_29.jpeg,Nile Telapiya,0.895903,Shorputi,0.015743,Shing,0.012559,False,False,False
+KU-BD-Fish (Khulna),Telapia,Telapiya,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Telapiya\Telapia_3.jpeg,Nile Telapiya,0.719139,Telapiya,0.052774,Shing,0.037483,False,True,False
+KU-BD-Fish (Khulna),Telapia,Telapiya,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Telapiya\Telapia_30.jpeg,Nile Telapiya,0.898352,Shorputi,0.01563,Shing,0.012957,False,False,False
+KU-BD-Fish (Khulna),Telapia,Telapiya,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Telapiya\Telapia_31.jpeg,Nile Telapiya,0.910354,Shing,0.014463,Shorputi,0.012536,False,False,False
+KU-BD-Fish (Khulna),Telapia,Telapiya,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Telapiya\Telapia_32.jpeg,Nile Telapiya,0.855082,Shorputi,0.018734,Shing,0.017712,False,False,False
+KU-BD-Fish (Khulna),Telapia,Telapiya,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Telapiya\Telapia_33.jpeg,Nile Telapiya,0.915431,Shorputi,0.012866,Shing,0.009934,False,False,False
+KU-BD-Fish (Khulna),Telapia,Telapiya,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Telapiya\Telapia_34.jpeg,Nile Telapiya,0.926394,Shorputi,0.010918,Shing,0.010233,False,False,False
+KU-BD-Fish (Khulna),Telapia,Telapiya,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Telapiya\Telapia_35.jpeg,Nile Telapiya,0.936808,Shing,0.010295,Shorputi,0.009594,False,False,False
+KU-BD-Fish (Khulna),Telapia,Telapiya,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Telapiya\Telapia_36.jpeg,Nile Telapiya,0.946981,Shorputi,0.007766,Shing,0.007326,False,False,False
+KU-BD-Fish (Khulna),Telapia,Telapiya,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Telapiya\Telapia_37.jpeg,Nile Telapiya,0.922423,Shorputi,0.011951,Shing,0.009907,False,False,False
+KU-BD-Fish (Khulna),Telapia,Telapiya,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Telapiya\Telapia_38.jpeg,Nile Telapiya,0.94099,Shing,0.009238,Shorputi,0.009092,False,False,False
+KU-BD-Fish (Khulna),Telapia,Telapiya,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Telapiya\Telapia_39.jpeg,Nile Telapiya,0.944068,Shorputi,0.008914,Shing,0.008204,False,False,False
+KU-BD-Fish (Khulna),Telapia,Telapiya,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Telapiya\Telapia_4.jpeg,Nile Telapiya,0.423895,Telapiya,0.212033,Shing,0.059245,False,True,True
+KU-BD-Fish (Khulna),Telapia,Telapiya,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Telapiya\Telapia_40.jpeg,Nile Telapiya,0.955247,Shorputi,0.007242,Shing,0.006068,False,False,False
+KU-BD-Fish (Khulna),Telapia,Telapiya,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Telapiya\Telapia_41.jpeg,Nile Telapiya,0.947326,Shorputi,0.007925,Shing,0.007367,False,False,False
+KU-BD-Fish (Khulna),Telapia,Telapiya,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Telapiya\Telapia_42.jpeg,Nile Telapiya,0.919607,Shorputi,0.012399,Shing,0.011407,False,False,False
+KU-BD-Fish (Khulna),Telapia,Telapiya,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Telapiya\Telapia_43.jpeg,Nile Telapiya,0.870185,Shorputi,0.017118,Shing,0.013542,False,False,False
+KU-BD-Fish (Khulna),Telapia,Telapiya,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Telapiya\Telapia_5.jpeg,Nile Telapiya,0.867714,Shing,0.020846,Shorputi,0.016871,False,False,False
+KU-BD-Fish (Khulna),Telapia,Telapiya,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Telapiya\Telapia_6.jpeg,Nile Telapiya,0.786885,Shing,0.028587,Shorputi,0.027483,False,False,False
+KU-BD-Fish (Khulna),Telapia,Telapiya,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Telapiya\Telapia_7.jpeg,Nile Telapiya,0.875881,Shing,0.017345,Shorputi,0.015264,False,False,False
+KU-BD-Fish (Khulna),Telapia,Telapiya,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Telapiya\Telapia_8.jpeg,Nile Telapiya,0.876973,Shing,0.017802,Shorputi,0.015494,False,False,False
+KU-BD-Fish (Khulna),Telapia,Telapiya,F:\all PROJECTS\tarek er project\data\ood\ku_bd_fish\Telapiya\Telapia_9.jpeg,Nile Telapiya,0.758583,Telapiya,0.037147,Shing,0.032329,False,True,False
+BD-Freshwater-Fish (Sylhet/Jessore),Freshwater Shark,Boal,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Boal\Freshwater Shark\Freshwater Shark  (1).jpg,Boal,0.743069,Shorputi,0.035844,Shing,0.031618,True,True,False
+BD-Freshwater-Fish (Sylhet/Jessore),Freshwater Shark,Boal,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Boal\Freshwater Shark\Freshwater Shark  (10).jpg,Boal,0.359492,Shing,0.079575,Grass Carp,0.058395,True,True,True
+BD-Freshwater-Fish (Sylhet/Jessore),Freshwater Shark,Boal,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Boal\Freshwater Shark\Freshwater Shark  (11).jpg,Boal,0.767314,Shing,0.027959,Shorputi,0.027109,True,True,False
+BD-Freshwater-Fish (Sylhet/Jessore),Freshwater Shark,Boal,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Boal\Freshwater Shark\Freshwater Shark  (12).jpg,Boal,0.855627,Shorputi,0.01991,Shing,0.018394,True,True,False
+BD-Freshwater-Fish (Sylhet/Jessore),Freshwater Shark,Boal,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Boal\Freshwater Shark\Freshwater Shark  (13).jpg,Boal,0.861996,Shing,0.021845,Shorputi,0.019376,True,True,False
+BD-Freshwater-Fish (Sylhet/Jessore),Freshwater Shark,Boal,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Boal\Freshwater Shark\Freshwater Shark  (14).jpg,Boal,0.556616,Shing,0.077699,Shorputi,0.039987,True,True,True
+BD-Freshwater-Fish (Sylhet/Jessore),Freshwater Shark,Boal,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Boal\Freshwater Shark\Freshwater Shark  (15).jpg,Boal,0.674287,Shing,0.040557,Grass Carp,0.0394,True,True,True
+BD-Freshwater-Fish (Sylhet/Jessore),Freshwater Shark,Boal,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Boal\Freshwater Shark\Freshwater Shark  (16).jpg,Boal,0.89425,Shing,0.025973,Shorputi,0.014673,True,True,False
+BD-Freshwater-Fish (Sylhet/Jessore),Freshwater Shark,Boal,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Boal\Freshwater Shark\Freshwater Shark  (17).jpg,Boal,0.823328,Shorputi,0.023192,Shing,0.018744,True,True,False
+BD-Freshwater-Fish (Sylhet/Jessore),Freshwater Shark,Boal,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Boal\Freshwater Shark\Freshwater Shark  (18).jpg,Boal,0.512291,Grass Carp,0.065883,Pangas,0.062633,True,True,True
+BD-Freshwater-Fish (Sylhet/Jessore),Freshwater Shark,Boal,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Boal\Freshwater Shark\Freshwater Shark  (19).jpg,Boal,0.847083,Shing,0.02201,Shorputi,0.020891,True,True,False
+BD-Freshwater-Fish (Sylhet/Jessore),Freshwater Shark,Boal,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Boal\Freshwater Shark\Freshwater Shark  (2).jpg,Boal,0.805016,Shorputi,0.02515,Shing,0.01985,True,True,False
+BD-Freshwater-Fish (Sylhet/Jessore),Freshwater Shark,Boal,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Boal\Freshwater Shark\Freshwater Shark  (20).jpg,Boal,0.867663,Shorputi,0.017573,Shing,0.016043,True,True,False
+BD-Freshwater-Fish (Sylhet/Jessore),Freshwater Shark,Boal,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Boal\Freshwater Shark\Freshwater Shark  (21).jpg,Boal,0.841401,Shorputi,0.022499,Shing,0.018489,True,True,False
+BD-Freshwater-Fish (Sylhet/Jessore),Freshwater Shark,Boal,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Boal\Freshwater Shark\Freshwater Shark  (22).jpg,Boal,0.831674,Shorputi,0.021965,Shing,0.018339,True,True,False
+BD-Freshwater-Fish (Sylhet/Jessore),Freshwater Shark,Boal,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Boal\Freshwater Shark\Freshwater Shark  (23).jpg,Boal,0.83514,Shing,0.020644,Shorputi,0.019325,True,True,False
+BD-Freshwater-Fish (Sylhet/Jessore),Freshwater Shark,Boal,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Boal\Freshwater Shark\Freshwater Shark  (24).jpg,Boal,0.876049,Shorputi,0.018394,Shing,0.01712,True,True,False
+BD-Freshwater-Fish (Sylhet/Jessore),Freshwater Shark,Boal,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Boal\Freshwater Shark\Freshwater Shark  (25).jpg,Boal,0.82421,Shorputi,0.021815,Shing,0.021491,True,True,False
+BD-Freshwater-Fish (Sylhet/Jessore),Freshwater Shark,Boal,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Boal\Freshwater Shark\Freshwater Shark  (26).jpg,Boal,0.86794,Shorputi,0.018622,Shing,0.018447,True,True,False
+BD-Freshwater-Fish (Sylhet/Jessore),Freshwater Shark,Boal,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Boal\Freshwater Shark\Freshwater Shark  (27).jpg,Boal,0.857885,Shorputi,0.019872,Shing,0.017948,True,True,False
+BD-Freshwater-Fish (Sylhet/Jessore),Freshwater Shark,Boal,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Boal\Freshwater Shark\Freshwater Shark  (28).jpg,Boal,0.864108,Shing,0.02081,Shorputi,0.01699,True,True,False
+BD-Freshwater-Fish (Sylhet/Jessore),Freshwater Shark,Boal,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Boal\Freshwater Shark\Freshwater Shark  (29).jpg,Boal,0.850853,Shorputi,0.021071,Shing,0.017341,True,True,False
+BD-Freshwater-Fish (Sylhet/Jessore),Freshwater Shark,Boal,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Boal\Freshwater Shark\Freshwater Shark  (3).jpg,Boal,0.705788,Shing,0.039698,Shorputi,0.034519,True,True,False
+BD-Freshwater-Fish (Sylhet/Jessore),Freshwater Shark,Boal,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Boal\Freshwater Shark\Freshwater Shark  (30).jpg,Boal,0.806856,Silver Carp,0.025823,Shing,0.021562,True,True,False
+BD-Freshwater-Fish (Sylhet/Jessore),Freshwater Shark,Boal,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Boal\Freshwater Shark\Freshwater Shark  (31).jpg,Boal,0.840668,Shorputi,0.020093,Shing,0.019693,True,True,False
+BD-Freshwater-Fish (Sylhet/Jessore),Freshwater Shark,Boal,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Boal\Freshwater Shark\Freshwater Shark  (32).jpg,Boal,0.861966,Shorputi,0.017678,Shing,0.015563,True,True,False
+BD-Freshwater-Fish (Sylhet/Jessore),Freshwater Shark,Boal,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Boal\Freshwater Shark\Freshwater Shark  (33).jpg,Boal,0.802461,Shing,0.043062,Shorputi,0.025248,True,True,False
+BD-Freshwater-Fish (Sylhet/Jessore),Freshwater Shark,Boal,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Boal\Freshwater Shark\Freshwater Shark  (34).jpg,Boal,0.842791,Shing,0.038944,Shorputi,0.020333,True,True,False
+BD-Freshwater-Fish (Sylhet/Jessore),Freshwater Shark,Boal,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Boal\Freshwater Shark\Freshwater Shark  (35).jpg,Boal,0.868734,Shorputi,0.018074,Shing,0.017122,True,True,False
+BD-Freshwater-Fish (Sylhet/Jessore),Freshwater Shark,Boal,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Boal\Freshwater Shark\Freshwater Shark  (36).jpg,Boal,0.815074,Shorputi,0.027474,Shing,0.020728,True,True,False
+BD-Freshwater-Fish (Sylhet/Jessore),Freshwater Shark,Boal,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Boal\Freshwater Shark\Freshwater Shark  (37).jpg,Boal,0.845987,Shorputi,0.021476,Shing,0.020015,True,True,False
+BD-Freshwater-Fish (Sylhet/Jessore),Freshwater Shark,Boal,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Boal\Freshwater Shark\Freshwater Shark  (38).jpg,Boal,0.837086,Shorputi,0.024685,Shing,0.017182,True,True,False
+BD-Freshwater-Fish (Sylhet/Jessore),Freshwater Shark,Boal,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Boal\Freshwater Shark\Freshwater Shark  (39).jpg,Boal,0.864696,Shorputi,0.018698,Shing,0.017586,True,True,False
+BD-Freshwater-Fish (Sylhet/Jessore),Freshwater Shark,Boal,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Boal\Freshwater Shark\Freshwater Shark  (4).jpg,Boal,0.864025,Shorputi,0.019668,Shing,0.018169,True,True,False
+BD-Freshwater-Fish (Sylhet/Jessore),Freshwater Shark,Boal,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Boal\Freshwater Shark\Freshwater Shark  (40).jpg,Boal,0.841907,Shing,0.029009,Shorputi,0.019265,True,True,False
+BD-Freshwater-Fish (Sylhet/Jessore),Freshwater Shark,Boal,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Boal\Freshwater Shark\Freshwater Shark  (41).jpg,Boal,0.847264,Shing,0.024309,Shorputi,0.021405,True,True,False
+BD-Freshwater-Fish (Sylhet/Jessore),Freshwater Shark,Boal,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Boal\Freshwater Shark\Freshwater Shark  (42).jpg,Boal,0.855927,Shing,0.032125,Shorputi,0.01787,True,True,False
+BD-Freshwater-Fish (Sylhet/Jessore),Freshwater Shark,Boal,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Boal\Freshwater Shark\Freshwater Shark  (43).jpg,Boal,0.847788,Shorputi,0.022676,Shing,0.016214,True,True,False
+BD-Freshwater-Fish (Sylhet/Jessore),Freshwater Shark,Boal,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Boal\Freshwater Shark\Freshwater Shark  (44).jpg,Boal,0.83968,Shorputi,0.020859,Shing,0.017729,True,True,False
+BD-Freshwater-Fish (Sylhet/Jessore),Freshwater Shark,Boal,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Boal\Freshwater Shark\Freshwater Shark  (45).jpg,Boal,0.82275,Shorputi,0.024767,Shing,0.017468,True,True,False
+BD-Freshwater-Fish (Sylhet/Jessore),Freshwater Shark,Boal,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Boal\Freshwater Shark\Freshwater Shark  (46).jpg,Boal,0.318077,Shing,0.222076,Shorputi,0.050934,True,True,True
+BD-Freshwater-Fish (Sylhet/Jessore),Freshwater Shark,Boal,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Boal\Freshwater Shark\Freshwater Shark  (47).jpg,Boal,0.849553,Shorputi,0.020304,Shing,0.016567,True,True,False
+BD-Freshwater-Fish (Sylhet/Jessore),Freshwater Shark,Boal,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Boal\Freshwater Shark\Freshwater Shark  (48).jpg,Boal,0.864353,Shorputi,0.017889,Shing,0.017754,True,True,False
+BD-Freshwater-Fish (Sylhet/Jessore),Freshwater Shark,Boal,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Boal\Freshwater Shark\Freshwater Shark  (49).jpg,Boal,0.819407,Shing,0.024357,Shorputi,0.022034,True,True,False
+BD-Freshwater-Fish (Sylhet/Jessore),Freshwater Shark,Boal,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Boal\Freshwater Shark\Freshwater Shark  (5).jpg,Boal,0.869934,Shorputi,0.01809,Shing,0.016774,True,True,False
+BD-Freshwater-Fish (Sylhet/Jessore),Freshwater Shark,Boal,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Boal\Freshwater Shark\Freshwater Shark  (50).jpg,Boal,0.870944,Shorputi,0.017829,Shing,0.01713,True,True,False
+BD-Freshwater-Fish (Sylhet/Jessore),Freshwater Shark,Boal,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Boal\Freshwater Shark\Freshwater Shark  (51).jpg,Boal,0.856219,Shorputi,0.018937,Shing,0.018486,True,True,False
+BD-Freshwater-Fish (Sylhet/Jessore),Freshwater Shark,Boal,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Boal\Freshwater Shark\Freshwater Shark  (52).jpg,Boal,0.802776,Shing,0.025096,Shorputi,0.022047,True,True,False
+BD-Freshwater-Fish (Sylhet/Jessore),Freshwater Shark,Boal,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Boal\Freshwater Shark\Freshwater Shark  (53).jpg,Boal,0.838359,Shorputi,0.02218,Shing,0.017241,True,True,False
+BD-Freshwater-Fish (Sylhet/Jessore),Freshwater Shark,Boal,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Boal\Freshwater Shark\Freshwater Shark  (54).jpg,Boal,0.845632,Shorputi,0.020435,Shing,0.018455,True,True,False
+BD-Freshwater-Fish (Sylhet/Jessore),Long-whiskered Catfish,Aair,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Aair\Long-whiskered Catfish\Long-whiskered Catfish  (1).jpg,Shing,0.96957,Shorputi,0.004598,Black Roi,0.002941,False,False,False
+BD-Freshwater-Fish (Sylhet/Jessore),Long-whiskered Catfish,Aair,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Aair\Long-whiskered Catfish\Long-whiskered Catfish  (10).jpg,Shing,0.947811,Shorputi,0.007084,Pangas,0.003569,False,False,False
+BD-Freshwater-Fish (Sylhet/Jessore),Long-whiskered Catfish,Aair,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Aair\Long-whiskered Catfish\Long-whiskered Catfish  (11).jpg,Shing,0.978603,Shorputi,0.003349,Black Roi,0.00229,False,False,False
+BD-Freshwater-Fish (Sylhet/Jessore),Long-whiskered Catfish,Aair,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Aair\Long-whiskered Catfish\Long-whiskered Catfish  (12).jpg,Shing,0.759428,Black Roi,0.074839,Shorputi,0.020893,False,False,False
+BD-Freshwater-Fish (Sylhet/Jessore),Long-whiskered Catfish,Aair,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Aair\Long-whiskered Catfish\Long-whiskered Catfish  (13).jpg,Shing,0.960816,Nile Telapiya,0.006306,Shorputi,0.005112,False,False,False
+BD-Freshwater-Fish (Sylhet/Jessore),Long-whiskered Catfish,Aair,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Aair\Long-whiskered Catfish\Long-whiskered Catfish  (14).jpg,Shing,0.960441,Shorputi,0.005417,Nile Telapiya,0.004492,False,False,False
+BD-Freshwater-Fish (Sylhet/Jessore),Long-whiskered Catfish,Aair,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Aair\Long-whiskered Catfish\Long-whiskered Catfish  (15).jpg,Shing,0.981744,Shorputi,0.003066,Magur,0.001288,False,False,False
+BD-Freshwater-Fish (Sylhet/Jessore),Long-whiskered Catfish,Aair,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Aair\Long-whiskered Catfish\Long-whiskered Catfish  (16).jpg,Shing,0.968281,Shorputi,0.004263,Nile Telapiya,0.003088,False,False,False
+BD-Freshwater-Fish (Sylhet/Jessore),Long-whiskered Catfish,Aair,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Aair\Long-whiskered Catfish\Long-whiskered Catfish  (17).jpg,Shing,0.93184,Nile Telapiya,0.009706,Shorputi,0.007784,False,False,False
+BD-Freshwater-Fish (Sylhet/Jessore),Long-whiskered Catfish,Aair,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Aair\Long-whiskered Catfish\Long-whiskered Catfish  (18).jpg,Shing,0.966223,Shorputi,0.00499,Magur,0.002089,False,False,False
+BD-Freshwater-Fish (Sylhet/Jessore),Long-whiskered Catfish,Aair,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Aair\Long-whiskered Catfish\Long-whiskered Catfish  (19).jpg,Shing,0.979613,Shorputi,0.0037,Grass Carp,0.001718,False,False,False
+BD-Freshwater-Fish (Sylhet/Jessore),Long-whiskered Catfish,Aair,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Aair\Long-whiskered Catfish\Long-whiskered Catfish  (2).jpg,Shing,0.955337,Shorputi,0.007471,Black Roi,0.00336,False,False,False
+BD-Freshwater-Fish (Sylhet/Jessore),Long-whiskered Catfish,Aair,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Aair\Long-whiskered Catfish\Long-whiskered Catfish  (20).jpg,Shing,0.964028,Shorputi,0.005004,Nile Telapiya,0.00415,False,False,False
+BD-Freshwater-Fish (Sylhet/Jessore),Long-whiskered Catfish,Aair,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Aair\Long-whiskered Catfish\Long-whiskered Catfish  (21).jpg,Shing,0.977666,Shorputi,0.003558,Black Roi,0.001899,False,False,False
+BD-Freshwater-Fish (Sylhet/Jessore),Long-whiskered Catfish,Aair,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Aair\Long-whiskered Catfish\Long-whiskered Catfish  (22).jpg,Shing,0.981797,Shorputi,0.002644,Grass Carp,0.001782,False,False,False
+BD-Freshwater-Fish (Sylhet/Jessore),Long-whiskered Catfish,Aair,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Aair\Long-whiskered Catfish\Long-whiskered Catfish  (23).jpg,Shing,0.897976,Mirror Carp,0.013285,Shorputi,0.011239,False,False,False
+BD-Freshwater-Fish (Sylhet/Jessore),Long-whiskered Catfish,Aair,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Aair\Long-whiskered Catfish\Long-whiskered Catfish  (24).jpg,Shing,0.90106,Shorputi,0.012292,Magur,0.011942,False,False,False
+BD-Freshwater-Fish (Sylhet/Jessore),Long-whiskered Catfish,Aair,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Aair\Long-whiskered Catfish\Long-whiskered Catfish  (25).jpg,Shing,0.892147,Shorputi,0.013522,Mrigel,0.013103,False,False,False
+BD-Freshwater-Fish (Sylhet/Jessore),Long-whiskered Catfish,Aair,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Aair\Long-whiskered Catfish\Long-whiskered Catfish  (26).jpg,Shing,0.940813,Grass Carp,0.008808,Shorputi,0.007862,False,False,False
+BD-Freshwater-Fish (Sylhet/Jessore),Long-whiskered Catfish,Aair,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Aair\Long-whiskered Catfish\Long-whiskered Catfish  (27).jpg,Shing,0.880423,Pangas,0.019207,Shorputi,0.014661,False,False,False
+BD-Freshwater-Fish (Sylhet/Jessore),Long-whiskered Catfish,Aair,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Aair\Long-whiskered Catfish\Long-whiskered Catfish  (28).jpg,Shing,0.978991,Shorputi,0.003378,Common Carp,0.001474,False,False,False
+BD-Freshwater-Fish (Sylhet/Jessore),Long-whiskered Catfish,Aair,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Aair\Long-whiskered Catfish\Long-whiskered Catfish  (29).jpg,Shing,0.958377,Magur,0.00681,Shorputi,0.005272,False,False,False
+BD-Freshwater-Fish (Sylhet/Jessore),Long-whiskered Catfish,Aair,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Aair\Long-whiskered Catfish\Long-whiskered Catfish  (3).jpg,Shing,0.967579,Shorputi,0.004529,Grass Carp,0.003089,False,False,False
+BD-Freshwater-Fish (Sylhet/Jessore),Long-whiskered Catfish,Aair,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Aair\Long-whiskered Catfish\Long-whiskered Catfish  (30).jpg,Shing,0.916339,Shorputi,0.009743,Nile Telapiya,0.005758,False,False,False
+BD-Freshwater-Fish (Sylhet/Jessore),Long-whiskered Catfish,Aair,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Aair\Long-whiskered Catfish\Long-whiskered Catfish  (31).jpg,Shing,0.905956,Shorputi,0.011917,Black Roi,0.011136,False,False,False
+BD-Freshwater-Fish (Sylhet/Jessore),Long-whiskered Catfish,Aair,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Aair\Long-whiskered Catfish\Long-whiskered Catfish  (32).jpg,Shing,0.97762,Shorputi,0.003559,Magur,0.001378,False,False,False
+BD-Freshwater-Fish (Sylhet/Jessore),Long-whiskered Catfish,Aair,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Aair\Long-whiskered Catfish\Long-whiskered Catfish  (33).jpg,Shing,0.980835,Shorputi,0.003098,Magur,0.001867,False,False,False
+BD-Freshwater-Fish (Sylhet/Jessore),Long-whiskered Catfish,Aair,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Aair\Long-whiskered Catfish\Long-whiskered Catfish  (34).jpg,Shing,0.965952,Shorputi,0.004689,Grass Carp,0.004427,False,False,False
+BD-Freshwater-Fish (Sylhet/Jessore),Long-whiskered Catfish,Aair,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Aair\Long-whiskered Catfish\Long-whiskered Catfish  (35).jpg,Shing,0.974688,Shorputi,0.003771,Grass Carp,0.002371,False,False,False
+BD-Freshwater-Fish (Sylhet/Jessore),Long-whiskered Catfish,Aair,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Aair\Long-whiskered Catfish\Long-whiskered Catfish  (36).jpg,Shing,0.946436,Black Roi,0.007024,Shorputi,0.006897,False,False,False
+BD-Freshwater-Fish (Sylhet/Jessore),Long-whiskered Catfish,Aair,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Aair\Long-whiskered Catfish\Long-whiskered Catfish  (37).jpg,Shing,0.562863,Mrigel,0.096679,Pangas,0.065454,False,False,True
+BD-Freshwater-Fish (Sylhet/Jessore),Long-whiskered Catfish,Aair,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Aair\Long-whiskered Catfish\Long-whiskered Catfish  (38).jpg,Shing,0.945835,Nile Telapiya,0.007134,Shorputi,0.006726,False,False,False
+BD-Freshwater-Fish (Sylhet/Jessore),Long-whiskered Catfish,Aair,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Aair\Long-whiskered Catfish\Long-whiskered Catfish  (39).jpg,Shing,0.961039,Shorputi,0.005374,Nile Telapiya,0.004781,False,False,False
+BD-Freshwater-Fish (Sylhet/Jessore),Long-whiskered Catfish,Aair,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Aair\Long-whiskered Catfish\Long-whiskered Catfish  (4).jpg,Shing,0.58667,Pangas,0.070173,Mrigel,0.048126,False,False,True
+BD-Freshwater-Fish (Sylhet/Jessore),Long-whiskered Catfish,Aair,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Aair\Long-whiskered Catfish\Long-whiskered Catfish  (40).jpg,Shing,0.97616,Shorputi,0.004161,DeshiPuti,0.001524,False,False,False
+BD-Freshwater-Fish (Sylhet/Jessore),Long-whiskered Catfish,Aair,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Aair\Long-whiskered Catfish\Long-whiskered Catfish  (41).jpg,Shing,0.965769,Shorputi,0.005087,Nile Telapiya,0.003989,False,False,False
+BD-Freshwater-Fish (Sylhet/Jessore),Long-whiskered Catfish,Aair,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Aair\Long-whiskered Catfish\Long-whiskered Catfish  (42).jpg,Shing,0.959989,Shorputi,0.005458,Grass Carp,0.004287,False,False,False
+BD-Freshwater-Fish (Sylhet/Jessore),Long-whiskered Catfish,Aair,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Aair\Long-whiskered Catfish\Long-whiskered Catfish  (43).jpg,Shing,0.981193,Shorputi,0.002974,Grass Carp,0.001893,False,False,False
+BD-Freshwater-Fish (Sylhet/Jessore),Long-whiskered Catfish,Aair,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Aair\Long-whiskered Catfish\Long-whiskered Catfish  (44).jpg,Shing,0.975761,Shorputi,0.004097,Foli,0.001985,False,False,False
+BD-Freshwater-Fish (Sylhet/Jessore),Long-whiskered Catfish,Aair,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Aair\Long-whiskered Catfish\Long-whiskered Catfish  (45).jpg,Shing,0.966929,Shorputi,0.005033,Magur,0.004155,False,False,False
+BD-Freshwater-Fish (Sylhet/Jessore),Long-whiskered Catfish,Aair,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Aair\Long-whiskered Catfish\Long-whiskered Catfish  (46).jpg,Shing,0.953649,Shorputi,0.006986,Grass Carp,0.005035,False,False,False
+BD-Freshwater-Fish (Sylhet/Jessore),Long-whiskered Catfish,Aair,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Aair\Long-whiskered Catfish\Long-whiskered Catfish  (47).jpg,Shing,0.950746,Shorputi,0.006928,Pangas,0.004644,False,False,False
+BD-Freshwater-Fish (Sylhet/Jessore),Long-whiskered Catfish,Aair,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Aair\Long-whiskered Catfish\Long-whiskered Catfish  (48).jpg,Shing,0.968297,Shorputi,0.004095,Nile Telapiya,0.003918,False,False,False
+BD-Freshwater-Fish (Sylhet/Jessore),Long-whiskered Catfish,Aair,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Aair\Long-whiskered Catfish\Long-whiskered Catfish  (49).jpg,Shing,0.968438,Shorputi,0.004583,Magur,0.002368,False,False,False
+BD-Freshwater-Fish (Sylhet/Jessore),Long-whiskered Catfish,Aair,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Aair\Long-whiskered Catfish\Long-whiskered Catfish  (5).jpg,Shing,0.92718,Nile Telapiya,0.014245,Shorputi,0.008552,False,False,False
+BD-Freshwater-Fish (Sylhet/Jessore),Long-whiskered Catfish,Aair,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Aair\Long-whiskered Catfish\Long-whiskered Catfish  (50).jpg,Shing,0.97252,Shorputi,0.004069,Magur,0.003436,False,False,False
+BD-Freshwater-Fish (Sylhet/Jessore),Long-whiskered Catfish,Aair,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Aair\Long-whiskered Catfish\Long-whiskered Catfish  (51).jpg,Shing,0.960222,Shorputi,0.005291,Mirror Carp,0.003755,False,False,False
+BD-Freshwater-Fish (Sylhet/Jessore),Long-whiskered Catfish,Aair,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Aair\Long-whiskered Catfish\Long-whiskered Catfish  (52).jpg,Shing,0.967858,Shorputi,0.004348,Nile Telapiya,0.003915,False,False,False
+BD-Freshwater-Fish (Sylhet/Jessore),Long-whiskered Catfish,Aair,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Aair\Long-whiskered Catfish\Long-whiskered Catfish  (53).jpg,Shing,0.962718,Shorputi,0.005155,Nile Telapiya,0.003918,False,False,False
+BD-Freshwater-Fish (Sylhet/Jessore),Long-whiskered Catfish,Aair,F:\all PROJECTS\tarek er project\data\ood\bd_freshwater\Aair\Long-whiskered Catfish\Long-whiskered Catfish  (54).jpg,Shing,0.961026,Shorputi,0.005847,Grass Carp,0.004468,False,False,False

@@ -1,0 +1,217 @@
+{
+  "total_scanned": 31606,
+  "valid_images": 31606,
+  "corrupt_images": 0,
+  "corrupt_files": [],
+  "num_classes": 28,
+  "phash_threshold": 6,
+  "exact_sha256_duplicate_images": 431,
+  "near_duplicate_pairs_within_threshold": 18026,
+  "total_unique_groups": 23235,
+  "multi_image_duplicate_groups": 3234,
+  "images_inside_duplicate_groups": 11605,
+  "split_counts": {
+    "train": 22124,
+    "val": 4742,
+    "test": 4740
+  },
+  "splits_hash": "b2284bc40731b4f8",
+  "per_class": {
+    "Aair": {
+      "total": 1804,
+      "train": 1263,
+      "val": 271,
+      "test": 270,
+      "unique_groups": 1347
+    },
+    "Black Roi": {
+      "total": 306,
+      "train": 214,
+      "val": 46,
+      "test": 46,
+      "unique_groups": 297
+    },
+    "Boal": {
+      "total": 1710,
+      "train": 1197,
+      "val": 256,
+      "test": 257,
+      "unique_groups": 1266
+    },
+    "Chapila": {
+      "total": 428,
+      "train": 300,
+      "val": 64,
+      "test": 64,
+      "unique_groups": 305
+    },
+    "Common Carp": {
+      "total": 517,
+      "train": 362,
+      "val": 78,
+      "test": 77,
+      "unique_groups": 443
+    },
+    "DeshiPuti": {
+      "total": 412,
+      "train": 288,
+      "val": 62,
+      "test": 62,
+      "unique_groups": 175
+    },
+    "Foli": {
+      "total": 562,
+      "train": 393,
+      "val": 84,
+      "test": 85,
+      "unique_groups": 497
+    },
+    "Grass Carp": {
+      "total": 410,
+      "train": 287,
+      "val": 62,
+      "test": 61,
+      "unique_groups": 336
+    },
+    "Ilish": {
+      "total": 1031,
+      "train": 722,
+      "val": 155,
+      "test": 154,
+      "unique_groups": 511
+    },
+    "KalBaush": {
+      "total": 917,
+      "train": 642,
+      "val": 138,
+      "test": 137,
+      "unique_groups": 553
+    },
+    "Katla": {
+      "total": 2196,
+      "train": 1537,
+      "val": 329,
+      "test": 330,
+      "unique_groups": 1791
+    },
+    "Koi": {
+      "total": 842,
+      "train": 589,
+      "val": 126,
+      "test": 127,
+      "unique_groups": 631
+    },
+    "Magur": {
+      "total": 574,
+      "train": 402,
+      "val": 86,
+      "test": 86,
+      "unique_groups": 221
+    },
+    "Mirror Carp": {
+      "total": 415,
+      "train": 290,
+      "val": 62,
+      "test": 63,
+      "unique_groups": 373
+    },
+    "Mrigel": {
+      "total": 2213,
+      "train": 1549,
+      "val": 332,
+      "test": 332,
+      "unique_groups": 1378
+    },
+    "Nile Telapiya": {
+      "total": 409,
+      "train": 286,
+      "val": 61,
+      "test": 62,
+      "unique_groups": 401
+    },
+    "Pabda": {
+      "total": 1764,
+      "train": 1235,
+      "val": 265,
+      "test": 264,
+      "unique_groups": 1340
+    },
+    "Pangas": {
+      "total": 1394,
+      "train": 976,
+      "val": 209,
+      "test": 209,
+      "unique_groups": 1046
+    },
+    "Puti": {
+      "total": 1560,
+      "train": 1092,
+      "val": 234,
+      "test": 234,
+      "unique_groups": 887
+    },
+    "Rui": {
+      "total": 3240,
+      "train": 2268,
+      "val": 486,
+      "test": 486,
+      "unique_groups": 2244
+    },
+    "Shing": {
+      "total": 60,
+      "train": 42,
+      "val": 9,
+      "test": 9,
+      "unique_groups": 59
+    },
+    "Shol": {
+      "total": 1424,
+      "train": 997,
+      "val": 214,
+      "test": 213,
+      "unique_groups": 1174
+    },
+    "Shorputi": {
+      "total": 44,
+      "train": 31,
+      "val": 7,
+      "test": 6,
+      "unique_groups": 29
+    },
+    "Silver Carp": {
+      "total": 400,
+      "train": 280,
+      "val": 60,
+      "test": 60,
+      "unique_groups": 305
+    },
+    "Taki": {
+      "total": 2223,
+      "train": 1556,
+      "val": 333,
+      "test": 334,
+      "unique_groups": 1941
+    },
+    "Tarabaim": {
+      "total": 1262,
+      "train": 883,
+      "val": 189,
+      "test": 190,
+      "unique_groups": 832
+    },
+    "Telapiya": {
+      "total": 2058,
+      "train": 1441,
+      "val": 309,
+      "test": 308,
+      "unique_groups": 1544
+    },
+    "Tengra": {
+      "total": 1431,
+      "train": 1002,
+      "val": 215,
+      "test": 214,
+      "unique_groups": 1310
+    }
+  }
+}

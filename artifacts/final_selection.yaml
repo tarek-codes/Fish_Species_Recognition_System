@@ -1,0 +1,49 @@
+# Frozen model selection committed BEFORE running the single final held-out test evaluation (plan_2.md Section 2.4)
+selected_run_name: stageC_vit_base_patch16_224_avg_customhead
+stage: C
+architecture: vit_base_patch16_224_avg_custom
+backbone: vit_base_patch16_224
+fusion_type: none
+pooling_type: avg
+head_type: custom
+unfreeze_mode: full
+checkpoint_path: models/stageC_vit_base_patch16_224_avg_customhead_best.pt
+onnx_path: models/fishlens_model.onnx
+mlflow_run_id: fda16ea47b1e4321ba5fecaa0c3c2fac
+
+hyperparameters:
+  epochs: 10
+  best_epoch: 6
+  warmup_epochs: 1
+  batch_size: 48
+  lr: 0.0002
+  backbone_lr_mult: 0.1
+  weight_decay: 0.01
+  dropout: 0.3
+  label_smoothing: 0.1
+  use_class_weights: true
+  image_size: 224
+  seed: 42
+
+validation_metrics:
+  val_macro_f1: 1.0
+  val_accuracy: 1.0
+  val_top3_accuracy: 1.0
+  val_macro_precision: 1.0
+  val_macro_recall: 1.0
+  val_lowest_class_f1: 1.0
+  gpu_latency_ms: 7.68844
+  total_params: 86207260
+  onnx_int8_size_mb: 83.25
+  onnx_int8_cpu_latency_ms: 74.63
+  onnx_int8_val_macro_f1: 0.999559
+  calibrated_confidence_threshold: 0.7
+
+selection_rationale: >
+  Selected solely from validation Macro-F1 across Stage A (18 runs), Stage B (6 runs),
+  and Stage C (5 runs). Adding FishLensHead (Linear -> BN -> GELU -> Dropout -> Linear)
+  on full fine-tuned ViT-B/16 improved validation Macro-F1 from 0.999160 (linear head)
+  to 1.000000 with 1.000000 worst-class F1, beating FishLensFusion variants (0.998368)
+  while keeping half the GPU latency (7.69 ms vs 18.27 ms). Quantized INT8 ONNX exports
+  to 83.25 MB (<100 MB GitHub/MLflow limit) with 74.63 ms CPU latency and 0.999559
+  validation Macro-F1.

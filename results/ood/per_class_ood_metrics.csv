@@ -1,0 +1,15 @@
+species,sources,ood_n,correct,errors,top1_acc,top3_acc,precision,recall,f1,mean_conf_pct,top_confused_as
+Aair,BD-Freshwater-Fish (Sylhet/Jessore),50,0,50,0.0,0.0,0.0,0.0,0.0,93.69,Shing
+Boal,"BD-Freshwater-Fish (Sylhet/Jessore), KU-BD-Fish (Khulna)",92,92,0,1.0,1.0,1.0,1.0,1.0,77.22,-
+Ilish,KU-BD-Fish (Khulna),52,51,1,0.9808,1.0,0.9444,0.9808,0.9623,51.99,Mrigel
+Katla,KU-BD-Fish (Khulna),50,47,3,0.94,1.0,1.0,0.94,0.9691,70.38,Black Roi
+Koi,KU-BD-Fish (Khulna),41,23,18,0.561,0.8293,1.0,0.561,0.7188,40.62,Nile Telapiya
+Mrigel,KU-BD-Fish (Khulna),73,46,27,0.6301,0.9863,0.7077,0.6301,0.6667,62.59,Grass Carp
+Pabda,KU-BD-Fish (Khulna),55,36,19,0.6545,1.0,0.973,0.6545,0.7826,36.98,Shing
+Pangas,KU-BD-Fish (Khulna),43,43,0,1.0,1.0,1.0,1.0,1.0,81.32,-
+Rui,KU-BD-Fish (Khulna),44,37,7,0.8409,1.0,0.8222,0.8409,0.8315,65.74,Mrigel
+Shing,KU-BD-Fish (Khulna),61,16,45,0.2623,1.0,0.1212,0.2623,0.1658,38.24,Magur
+Shorputi,KU-BD-Fish (Khulna),30,0,30,0.0,0.7333,0.0,0.0,0.0,38.66,Grass Carp
+Silver Carp,KU-BD-Fish (Khulna),42,34,8,0.8095,0.8095,1.0,0.8095,0.8947,90.8,Grass Carp
+Taki,KU-BD-Fish (Khulna),71,0,71,0.0,0.0563,0.0,0.0,0.0,40.73,Shing
+Telapiya,KU-BD-Fish (Khulna),43,0,43,0.0,0.2326,0.0,0.0,0.0,84.38,Nile Telapiya

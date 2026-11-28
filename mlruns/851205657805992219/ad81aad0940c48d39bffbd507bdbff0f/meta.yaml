@@ -1,0 +1,14 @@
+artifact_uri: file:./mlruns/851205657805992219/ad81aad0940c48d39bffbd507bdbff0f/artifacts
+end_time: 1795644632539
+entry_point_name: ''
+experiment_id: '851205657805992219'
+lifecycle_stage: active
+run_id: ad81aad0940c48d39bffbd507bdbff0f
+run_name: stageA_efficientnet_b0_knn
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1795644631941
+status: 3
+tags: []
+user_id: faisa
